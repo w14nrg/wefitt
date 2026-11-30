@@ -35,6 +35,7 @@ NAV = [
     ('Kitchens', 'kitchen-fitting-fulham'),
     ('Bathrooms', 'bathroom-fitting-fulham'),
     ('En-suites', 'en-suite-fitting-fulham'),
+    ('EV chargers', 'electrics/ev-chargers'),
     ('What we fit', '#building'),
     ('Visit us', 'contact'),
 ]
