@@ -162,11 +162,12 @@ HOME = {
 <h1 class="tag">Kitchen fitters &amp; bathroom fitters in Fulham</h1>
 <p class="big" aria-hidden="true">We fit<span class="dots"><span>.</span><span>.</span><span>.</span></span><br><span class="rotor"><span class="word" data-words='["kitchens","bathrooms","en-suites","doors","loft windows","bike stores","almost anything"]'>kitchens</span><span class="caret"></span></span></p>
 <p class="sr-only">We fit kitchens, bathrooms, en-suites, doors, loft windows, bike stores and almost anything else.</p>
-<p class="lead">Bought it already? We'll fit it. Starting from scratch? We'll design, supply and fit it. A new tap or a whole new kitchen across Fulham, Hammersmith, Kensington and Chelsea, it's the same team from the shop on Munster Road.</p>
+<p class="lead">Bought it already? We'll fit it. Starting from scratch? We'll design, supply and fit it. Pass the shop on your way to work? We'll come to your home, wherever you live in London or Surrey.</p>
 <div class="row">
 <button class="btn btn-go" data-picker="">Talk to us on WhatsApp</button>
 <a class="btn btn-line" href="tel:{{{{TEL}}}}">Call {{{{PHONE}}}}</a>
 </div>
+<p class="reach"><span class="reach-pin" aria-hidden="true"></span><span><strong>Shop on Munster Road, Fulham</strong> · We come to you across London &amp; Surrey</span></p>
 </div>
 <div class="hero-house" role="region" aria-label="Pick a room, see what we fit">
 <p class="kicker hh-top">Pick a room. See what we fit.</p>
@@ -666,6 +667,7 @@ CONTACT = {
 <div class="prose" style="max-width:760px">
 <h2>Areas we cover</h2>
 <p>Fulham first, as it's on our doorstep, then Hammersmith, Kensington and Chelsea. We also cover Parsons Green, Sands End, Putney, Wandsworth, West Kensington, Earl's Court and Barons Court.</p>
+<p>Work in Fulham but live further out? Lots of people pass the shop on their way to work. We fit across London and Surrey, so if you live in Wimbledon, Clapham, Richmond, Kingston or beyond, we'll come to you.</p>
 <h2>Full renovations</h2>
 <p>For a full design-and-build renovation, see <a href="https://www.en-suite.co.uk">En-Suites &amp; Bathrooms</a>. It's the same company, the same team and the same shop.</p>
 </div>

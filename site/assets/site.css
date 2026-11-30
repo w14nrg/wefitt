@@ -250,3 +250,7 @@ a{color:var(--copper)}a:hover{color:#E0A56B}
 .hh-x{position:absolute;right:8px;top:6px;width:44px;height:44px;border:0;background:none;color:var(--cream-3);font-size:28px;cursor:pointer}
 .hh-card h3{padding-right:40px}
 @media(max-width:600px){.hero-house{min-height:0}}
+.reach{display:flex;align-items:center;gap:10px;margin:2px 0 0;padding:10px 16px;border:1px solid var(--line);border-radius:999px;width:fit-content;max-width:100%;font-size:15px;color:var(--cream-2,#E4DED5)}
+.reach strong{color:var(--cream,#F2EEE8)}
+.reach-pin{flex:none;width:10px;height:10px;border-radius:50%;background:var(--go);box-shadow:0 0 0 4px rgba(255,121,0,.2)}
+@media(max-width:600px){.reach{border-radius:16px;align-items:flex-start}.reach-pin{margin-top:6px}}
