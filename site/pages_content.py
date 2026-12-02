@@ -159,7 +159,7 @@ HOME = {
     'body': f'''
 <section class="wrap hero">
 <div class="stack" style="gap:22px">
-<h1 class="tag">Kitchen fitters &amp; bathroom fitters in Fulham</h1>
+<h1 class="tag">Kitchen &amp; bathroom fitters in Fulham and across London &amp; Surrey</h1>
 <p class="big" aria-hidden="true">We fit<span class="dots"><span>.</span><span>.</span><span>.</span></span><br><span class="rotor"><span class="word" data-words='["kitchens","bathrooms","en-suites","doors","loft windows","bike stores","almost anything"]'>kitchens</span><span class="caret"></span></span></p>
 <p class="sr-only">We fit kitchens, bathrooms, en-suites, doors, loft windows, bike stores and almost anything else.</p>
 <p class="lead">Bought it already? We'll fit it. Starting from scratch? We'll design, supply and fit it. Pass the shop on your way to work? We'll come to your home, wherever you live in London or Surrey.</p>
@@ -167,7 +167,7 @@ HOME = {
 <button class="btn btn-go" data-picker="">Talk to us on WhatsApp</button>
 <a class="btn btn-line" href="tel:{{{{TEL}}}}">Call {{{{PHONE}}}}</a>
 </div>
-<p class="reach"><span class="reach-pin" aria-hidden="true"></span><span><strong>Shop on Munster Road, Fulham</strong> · We come to you across London &amp; Surrey</span></p>
+<p class="reach"><span class="reach-pin" aria-hidden="true"></span><span><strong>Pop into the shop on Munster Road, Fulham</strong> · or we come to you</span></p>
 </div>
 <div class="hero-house" role="region" aria-label="Pick a room, see what we fit">
 <p class="kicker hh-top">Pick a room. See what we fit.</p>
