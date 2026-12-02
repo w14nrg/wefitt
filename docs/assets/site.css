@@ -290,3 +290,9 @@ a{color:var(--copper)}a:hover{color:#E0A56B}
 @keyframes ilsheen{0%{transform:skewX(-20deg) translateX(0)}100%{transform:skewX(-20deg) translateX(820px)}}
 .il-suck{animation:ilflow 1.2s linear infinite;opacity:.6}
 @media(prefers-reduced-motion:reduce){.il-drift,.il-spin,.il-rain,.il-swing,.il-sheen,.il-suck{animation:none}.il-rain{opacity:.6}}
+
+.mini-note{display:flex;align-items:center;gap:16px;margin-top:20px;padding:16px 20px;border:1px solid #3A3530;border-radius:14px;color:inherit;text-decoration:none;max-width:760px}
+.mini-note:hover{border-color:#FF7900}
+.mn-tag{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#FF7900}
+.mn-go{margin-left:auto;color:#FF7900;font-weight:700;white-space:nowrap}
+@media(max-width:600px){.mini-note{flex-wrap:wrap}.mn-go{margin-left:0}}
