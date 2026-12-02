@@ -3,6 +3,8 @@ from html import escape
 from pages_content import CATEGORIES, ITEMS, BIG, _faqs, _crumbs
 from items_a import ITEMS_A
 from items_b import ITEMS_B
+from illus import ILLUS, _more
+CAT_ILLUS = _more().CATS
 
 ALL_ITEMS = ITEMS_A + ITEMS_B
 LOOKUP = dict(ITEMS); LOOKUP.update(BIG)
@@ -78,7 +80,7 @@ def side(item):
 
 def item_page(it):
     cat = CAT_BY_SLUG[it['cat']]
-    areas_kicker = 'Fulham, Hammersmith &amp; Chelsea' if it.get('plumb') else 'Fulham, Hammersmith, Kensington &amp; Chelsea'
+    areas_kicker = 'Fulham, Hammersmith &amp; Chelsea' if it.get('plumb') else 'Fulham, London &amp; Surrey'
     facts = ''.join(f'<div><b>{escape(b)}</b><span>{escape(s)}</span></div>' for b, s in it['facts'])
     types = ''.join(f'<li><strong>{escape(n)}.</strong> {escape(t)}</li>' for n, t in it['types'])
     steps = ''.join(f'<h3>{i}. {escape(t)}</h3><p>{escape(d)}</p>' for i, (t, d) in enumerate(it['steps'], 1))
@@ -90,11 +92,14 @@ def item_page(it):
     area_h = f'{it["name"]} in Fulham, Hammersmith and Chelsea' if it.get('plumb') else f'{it["name"]} in Fulham, Hammersmith, Kensington and Chelsea'
     body = _crumbs([(cat['name'], cat['slug']), (it['name'], it['slug'])]) + f'''
 <section class="wrap" style="padding-top:28px">
+<div class="{'item-hero' if it['slug'] in ILLUS else ''}">
 <div class="stack" style="gap:20px;max-width:860px">
 <p class="kicker">{escape(cat['name'])} · {areas_kicker}</p>
 <h1 class="h-xl">{escape(it['h1'])}</h1>
 <p class="lead">{escape(it['lead'])}</p>
 <div class="row"><button class="btn btn-go" data-picker="{escape(it['job'])}">Talk to us on WhatsApp</button><a class="btn btn-line" href="tel:{{{{TEL}}}}">Call {{{{PHONE}}}}</a></div>
+</div>
+{ILLUS[it['slug']]() if it['slug'] in ILLUS else ''}
 </div>
 <div class="facts" style="margin-top:32px">{facts}</div>
 </section>
@@ -132,11 +137,14 @@ def cat_page(slug):
     wt, wd = info['why']
     body = _crumbs([(c['name'], slug)]) + f'''
 <section class="wrap" style="padding-top:28px">
+<div class="item-hero">
 <div class="stack" style="gap:20px;max-width:860px">
-<p class="kicker">{escape(c['name'])} · Fulham, Hammersmith, Kensington &amp; Chelsea</p>
+<p class="kicker">{escape(c['name'])} · {'Fulham, Hammersmith &amp; Chelsea' if slug == 'plumbing-fittings' else 'Fulham, London &amp; Surrey'}</p>
 <h1 class="h-xl">{escape(info['h1'])}</h1>
 <p class="lead">{escape(info['lead'])}</p>
 <div class="row"><button class="btn btn-go" data-picker="">Talk to us on WhatsApp</button><a class="btn btn-line" href="tel:{{{{TEL}}}}">Call {{{{PHONE}}}}</a></div>
+</div>
+{CAT_ILLUS[slug]() if slug in CAT_ILLUS else ''}
 </div>
 </section>
 <section class="wrap band"><div class="grid">{cards}</div></section>

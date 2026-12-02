@@ -1,4 +1,6 @@
 # Page content for the We Fitt site. Every page's wording is unique to that page.
+from illus import ILLUS, _more
+_more()
 # Internal links: {{link:slug}}  ·  phone: {{PHONE}} {{TEL}}
 
 CATEGORIES = [
@@ -159,14 +161,15 @@ HOME = {
     'body': f'''
 <section class="wrap hero">
 <div class="stack" style="gap:22px">
-<h1 class="tag">Kitchen fitters &amp; bathroom fitters in Fulham</h1>
+<h1 class="tag">Bathrooms, kitchens and anything in between<span class="tag-sub"> · Fitted across Fulham, London &amp; Surrey</span></h1>
 <p class="big" aria-hidden="true">We fit<span class="dots"><span>.</span><span>.</span><span>.</span></span><br><span class="rotor"><span class="word" data-words='["kitchens","bathrooms","en-suites","doors","loft windows","bike stores","almost anything"]'>kitchens</span><span class="caret"></span></span></p>
 <p class="sr-only">We fit kitchens, bathrooms, en-suites, doors, loft windows, bike stores and almost anything else.</p>
-<p class="lead">Bought it already? We'll fit it. Starting from scratch? We'll design, supply and fit it. A new tap or a whole new kitchen across Fulham, Hammersmith, Kensington and Chelsea, it's the same team from the shop on Munster Road.</p>
+<p class="lead">Bought it already? We'll fit it. Starting from scratch? We'll design, supply and fit it. Pass the shop on your way to work? We'll come to your home, wherever you live in London or Surrey.</p>
 <div class="row">
 <button class="btn btn-go" data-picker="">Talk to us on WhatsApp</button>
 <a class="btn btn-line" href="tel:{{{{TEL}}}}">Call {{{{PHONE}}}}</a>
 </div>
+<p class="reach"><span class="reach-pin" aria-hidden="true"></span><span><strong>Pop into the shop on Munster Road, Fulham</strong> · or we come to you</span></p>
 </div>
 <div class="hero-house" role="region" aria-label="Pick a room, see what we fit">
 <p class="kicker hh-top">Pick a room. See what we fit.</p>
@@ -216,6 +219,7 @@ HOME = {
 </div>
 <div class="grid">{cat_cards}</div>
 <p class="lead" style="margin-top:28px">Something not on the list? Ask us. If it goes in a home or a garden, chances are we fit it.</p>
+<a class="mini-note reveal" href="{{{{link:bike-and-bin-stores}}}}"><span class="mn-tag">Also</span><span><strong>Bike &amp; bin stores with a living roof.</strong> Built to measure for front and back gardens.</span><span class="mn-go">Have a look &rarr;</span></a>
 </section>
 
 <section class="wrap band" aria-labelledby="ev-title" style="padding-top:0">
@@ -260,31 +264,6 @@ HOME = {
 </div>
 </section>
 
-<section class="wrap band" aria-labelledby="stores-title" style="padding-top:0">
-<div class="garden garden-grid reveal">
-<div class="g-text stack" style="gap:20px">
-<p class="kicker">New at We Fitt</p>
-<h2 id="stores-title" class="h-l">Bike &amp; bin stores with a living roof</h2>
-<p class="lead" style="color:#D6D0C7">Hide the wheelie bins and lock the bikes away, with a roof of growing sedum on top. Built to measure for Fulham front and back gardens.</p>
-</div>
-<div class="mini-store g-draw" data-store>
-<div class="stage"><svg viewBox="0 0 520 300" role="img" aria-label="Drawing of a bike and bin store"></svg></div>
-<div class="row" style="justify-content:center;gap:16px;margin-top:14px">
-<div class="seg" data-key="roof" aria-label="Roof"><button data-v="Green sedum roof" aria-pressed="true">Green roof</button><button data-v="Plain roof" aria-pressed="false">Plain roof</button></div>
-<div class="seg" data-key="mix" aria-label="What goes in it"><button data-v="Bikes" aria-pressed="false">Bikes</button><button data-v="Bins" aria-pressed="false">Bins</button><button data-v="Both" aria-pressed="true">Both</button></div>
-</div>
-</div>
-<div class="g-extra stack" style="gap:20px"><div class="ticks">
-<p><strong>Built to measure</strong>Made on site to fit your space.</p>
-<p><strong>Bikes, bins or both</strong>Lockable doors, room for what you need.</p>
-<p><strong>Green roof option</strong>Sedum planting that softens the look.</p>
-<p><strong>Planning checked</strong>We check what your street needs first.</p>
-</div>
-<div class="row"><a class="btn btn-go" href="{{{{link:bike-and-bin-stores}}}}">Design your store</a></div>
-</div>
-</div>
-</section>
-
 <section class="raised band" aria-label="How it works">
 <div class="wrap steps">
 <div class="reveal"><span class="n">1</span><h3>Talk to us</h3><p>WhatsApp a picture of the job, call, or pop into the shop.</p></div>
@@ -302,7 +281,7 @@ HOME = {
 <p class="muted">Covering Fulham, Hammersmith, Kensington, Chelsea and the areas around them: Parsons Green, Putney, Wandsworth, West Kensington, Earl's Court and Barons Court.</p>
 <div class="row"><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=287+Munster+Road+London+SW6+6BW">Open in Google Maps</a></div>
 </div>
-{_ph('Map of Munster Road', 'A simple drawn map of the shop and nearby streets goes here.', '320px')}
+{ILLUS['map']()}
 </div>
 </section>
 '''}
@@ -322,12 +301,12 @@ KITCHEN = {
     'body': _crumbs([('Kitchen fitting', 'kitchen-fitting-fulham')]) + f'''
 <section class="wrap hero" style="padding-top:28px">
 <div class="stack" style="gap:20px">
-<p class="kicker">Kitchen fitting · Fulham, Hammersmith, Kensington &amp; Chelsea</p>
+<p class="kicker">Kitchen fitting · Fulham, London &amp; Surrey</p>
 <h1 class="h-xl">Kitchen fitters in Fulham</h1>
 <p class="lead">Got a kitchen sitting in boxes? We build it, fit it and finish it, worktops and all. Haven't bought one yet? We'll design, supply and fit it for you.</p>
 <div class="row"><button class="btn btn-go" data-picker="Kitchen fitting">Talk to us on WhatsApp</button><a class="btn btn-line" href="tel:{{{{TEL}}}}">Call {{{{PHONE}}}}</a></div>
 </div>
-{_ph('Finished kitchen photo', 'A kitchen we have fitted goes here.', '400px')}
+{ILLUS['kitchen']()}
 </section>
 <div class="wrap article band" style="padding-top:24px">
 <div class="prose">
@@ -404,12 +383,12 @@ BATHROOM = {
     'body': _crumbs([('Bathroom fitting', 'bathroom-fitting-fulham')]) + f'''
 <section class="wrap hero" style="padding-top:28px">
 <div class="stack" style="gap:20px">
-<p class="kicker">Bathroom fitting · Fulham, Hammersmith, Kensington &amp; Chelsea</p>
+<p class="kicker">Bathroom fitting · Fulham, London &amp; Surrey</p>
 <h1 class="h-xl">Bathroom fitters in Fulham</h1>
 <p class="lead">You've chosen the suite and now you need it fitted properly. Or you're starting from nothing. Either way it's the same team, from stripping out the old bathroom to the last bead of sealant.</p>
 <div class="row"><button class="btn btn-go" data-picker="Bathroom fitting">Talk to us on WhatsApp</button><a class="btn btn-line" href="tel:{{{{TEL}}}}">Call {{{{PHONE}}}}</a></div>
 </div>
-{_ph('Finished bathroom photo', 'A bathroom we have fitted goes here.', '400px')}
+{ILLUS['bathroom']()}
 </section>
 <div class="wrap article band" style="padding-top:24px">
 <div class="prose">
@@ -483,12 +462,12 @@ ENSUITE = {
     'body': _crumbs([('En-suite fitting', 'en-suite-fitting-fulham')]) + f'''
 <section class="wrap hero" style="padding-top:28px">
 <div class="stack" style="gap:20px">
-<p class="kicker">En-suite fitting · Fulham, Hammersmith, Kensington &amp; Chelsea</p>
+<p class="kicker">En-suite fitting · Fulham, London &amp; Surrey</p>
 <h1 class="h-xl">En-suite fitting in Fulham</h1>
 <p class="lead">A shower room in the bedroom changes how a house works in the morning. We find the space, solve the drainage, build the walls and fit it out.</p>
 <div class="row"><button class="btn btn-go" data-picker="En-suite fitting">Talk to us on WhatsApp</button><a class="btn btn-line" href="tel:{{{{TEL}}}}">Call {{{{PHONE}}}}</a></div>
 </div>
-{_ph('En-suite photo', 'An en-suite we have built goes here.', '400px')}
+{ILLUS['ensuite']()}
 </section>
 <div class="wrap article band" style="padding-top:24px">
 <div class="prose">
@@ -555,7 +534,7 @@ STORES = {
 <p class="lead">Wheelie bins on show and bikes in the hallway are a London front-garden problem. We build timber stores to measure, with lockable doors and an optional roof of growing sedum.</p>
 <div class="row"><a class="btn btn-go" href="#builder">Design your store</a><a class="btn btn-line" href="tel:{{{{TEL}}}}">Call {{{{PHONE}}}}</a></div>
 </div>
-{_ph('Bike / bin store photo', 'Your first finished store with its green roof goes here.', '400px').replace('class="ph"', 'class="ph" style="background:#2A2622;border-color:#6B6259"')}
+{ILLUS['bin-store']()}
 </section>
 
 <section class="wrap" id="builder" aria-labelledby="builder-title">
@@ -666,6 +645,7 @@ CONTACT = {
 <div class="prose" style="max-width:760px">
 <h2>Areas we cover</h2>
 <p>Fulham first, as it's on our doorstep, then Hammersmith, Kensington and Chelsea. We also cover Parsons Green, Sands End, Putney, Wandsworth, West Kensington, Earl's Court and Barons Court.</p>
+<p>Work in Fulham but live further out? Lots of people pass the shop on their way to work. We fit across London and Surrey, so if you live in Wimbledon, Clapham, Richmond, Kingston or beyond, we'll come to you.</p>
 <h2>Full renovations</h2>
 <p>For a full design-and-build renovation, see <a href="https://www.en-suite.co.uk">En-Suites &amp; Bathrooms</a>. It's the same company, the same team and the same shop.</p>
 </div>
