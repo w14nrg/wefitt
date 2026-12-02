@@ -174,6 +174,12 @@ def footer(depth, mode):
 </footer>'''
 
 
+def reach_h1(html):
+    """Big heading keeps the job name; 'in Fulham' moves to a smaller line that also says London & Surrey (still inside the h1)."""
+    import re
+    html = re.sub(r'(<h1[^>]*>)(.+?), built in Fulham</h1>', r'\1\2<span class="h1-where">built in Fulham and across London &amp; Surrey</span></h1>', html)
+    return re.sub(r'(<h1[^>]*>)(.+?) in Fulham</h1>', r'\1\2<span class="h1-where">in Fulham and across London &amp; Surrey</span></h1>', html)
+
 def render(page, mode):
     slug = page['slug']
     depth = 0 if slug == '' else slug.count('/') + 1
@@ -344,7 +350,7 @@ def build(mode):
         d = os.path.join(out, page['slug']) if page['slug'] else out
         os.makedirs(d, exist_ok=True)
         with open(os.path.join(d, 'index.html'), 'w') as f:
-            f.write(render(page, mode))
+            f.write(reach_h1(render(page, mode)))
     os.makedirs(os.path.join(out, '3d-house'), exist_ok=True)
     with open(os.path.join(out, '3d-house', 'index.html'), 'w') as f:
         f.write(render_3d(mode))
