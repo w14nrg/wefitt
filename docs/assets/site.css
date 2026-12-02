@@ -254,3 +254,4 @@ a{color:var(--copper)}a:hover{color:#E0A56B}
 .reach strong{color:var(--cream,#F2EEE8)}
 .reach-pin{flex:none;width:10px;height:10px;border-radius:50%;background:var(--go);box-shadow:0 0 0 4px rgba(255,121,0,.2)}
 @media(max-width:600px){.reach{border-radius:16px;align-items:flex-start}.reach-pin{margin-top:6px}}
+.tag-sub{color:var(--cream-3,#B8B1A7)}
