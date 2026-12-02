@@ -498,7 +498,7 @@ MORE = {
     'bathroom': bathroom,
     'ensuite': ensuite,
     'bin-store': bin_store,
-    'map': shop_map,
+    'map': __import__('shop_map').shop_map,
 }
 
 # one picture for each category page (different from the pages under it where possible)
