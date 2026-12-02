@@ -178,7 +178,8 @@ def reach_h1(html):
     """Big heading keeps the job name; 'in Fulham' moves to a smaller line that also says London & Surrey (still inside the h1)."""
     import re
     html = re.sub(r'(<h1[^>]*>)(.+?), built in Fulham</h1>', r'\1\2 <span class="h1-where">built in Fulham and across London &amp; Surrey</span></h1>', html)
-    return re.sub(r'(<h1[^>]*>)(.+?) in Fulham</h1>', r'\1\2 <span class="h1-where">in Fulham and across London &amp; Surrey</span></h1>', html)
+    where = 'in Fulham, Hammersmith &amp; Chelsea' if 'Fulham, Hammersmith &amp; Chelsea</p>' in html else 'in Fulham and across London &amp; Surrey'
+    return re.sub(r'(<h1[^>]*>)(.+?) in Fulham</h1>', lambda m: m.group(1) + m.group(2) + ' <span class="h1-where">' + where + '</span></h1>', html)
 
 def render(page, mode):
     slug = page['slug']

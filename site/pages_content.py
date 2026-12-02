@@ -323,7 +323,7 @@ KITCHEN = {
     'body': _crumbs([('Kitchen fitting', 'kitchen-fitting-fulham')]) + f'''
 <section class="wrap hero" style="padding-top:28px">
 <div class="stack" style="gap:20px">
-<p class="kicker">Kitchen fitting · Fulham, Hammersmith, Kensington &amp; Chelsea</p>
+<p class="kicker">Kitchen fitting · Fulham, London &amp; Surrey</p>
 <h1 class="h-xl">Kitchen fitters in Fulham</h1>
 <p class="lead">Got a kitchen sitting in boxes? We build it, fit it and finish it, worktops and all. Haven't bought one yet? We'll design, supply and fit it for you.</p>
 <div class="row"><button class="btn btn-go" data-picker="Kitchen fitting">Talk to us on WhatsApp</button><a class="btn btn-line" href="tel:{{{{TEL}}}}">Call {{{{PHONE}}}}</a></div>
@@ -405,7 +405,7 @@ BATHROOM = {
     'body': _crumbs([('Bathroom fitting', 'bathroom-fitting-fulham')]) + f'''
 <section class="wrap hero" style="padding-top:28px">
 <div class="stack" style="gap:20px">
-<p class="kicker">Bathroom fitting · Fulham, Hammersmith, Kensington &amp; Chelsea</p>
+<p class="kicker">Bathroom fitting · Fulham, London &amp; Surrey</p>
 <h1 class="h-xl">Bathroom fitters in Fulham</h1>
 <p class="lead">You've chosen the suite and now you need it fitted properly. Or you're starting from nothing. Either way it's the same team, from stripping out the old bathroom to the last bead of sealant.</p>
 <div class="row"><button class="btn btn-go" data-picker="Bathroom fitting">Talk to us on WhatsApp</button><a class="btn btn-line" href="tel:{{{{TEL}}}}">Call {{{{PHONE}}}}</a></div>
@@ -484,7 +484,7 @@ ENSUITE = {
     'body': _crumbs([('En-suite fitting', 'en-suite-fitting-fulham')]) + f'''
 <section class="wrap hero" style="padding-top:28px">
 <div class="stack" style="gap:20px">
-<p class="kicker">En-suite fitting · Fulham, Hammersmith, Kensington &amp; Chelsea</p>
+<p class="kicker">En-suite fitting · Fulham, London &amp; Surrey</p>
 <h1 class="h-xl">En-suite fitting in Fulham</h1>
 <p class="lead">A shower room in the bedroom changes how a house works in the morning. We find the space, solve the drainage, build the walls and fit it out.</p>
 <div class="row"><button class="btn btn-go" data-picker="En-suite fitting">Talk to us on WhatsApp</button><a class="btn btn-line" href="tel:{{{{TEL}}}}">Call {{{{PHONE}}}}</a></div>
