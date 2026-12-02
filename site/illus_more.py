@@ -262,6 +262,28 @@ def taps():
     return _wrap('Drawing of a new mixer tap running', svg(b))
 
 
+def boiling_tap():
+    b = tiles(0, 0, 584, 230, 40, 20, fill='#2F3B44', line='#3A4852', bond=True)
+    b += f'<rect y="222" width="584" height="20" fill="{OAK}"/><rect y="242" width="584" height="178" fill="{UNIT}"/>'
+    # sink
+    b += f'<path d="M150 222 L150 250 Q150 262 162 262 L330 262 Q342 262 342 250 L342 222 Z" fill="#B9C0C6"/><rect x="146" y="218" width="200" height="6" rx="3" fill="#D7DCE0"/>'
+    # tap with steam
+    b += f'<rect x="300" y="110" width="16" height="110" rx="7" fill="{STEEL}"/><path d="M308 118 Q308 78 266 78 L250 78" fill="none" stroke="{STEEL}" stroke-width="14" stroke-linecap="round"/>'
+    b += f'<rect x="316" y="150" width="30" height="10" rx="5" fill="{O}"/><rect x="316" y="182" width="24" height="9" rx="4.5" fill="{STEEL}"/>'
+    b += f'<line class="il-flow" x1="250" y1="88" x2="250" y2="236" stroke="#E9F3FA" stroke-width="6" stroke-linecap="round" opacity=".85"/>'
+    b += steam([230, 250, 270], 150) + steam([240, 262], 110)
+    # cupboard cut away
+    b += f'<rect x="120" y="262" width="300" height="146" rx="6" fill="#141311"/>'
+    b += f'<rect x="150" y="290" width="70" height="106" rx="18" fill="#3A3530"/><rect class="il-glow" x="160" y="318" width="50" height="8" rx="4" fill="{O}"/><text x="185" y="356" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="800" fill="#F4EFE6">100°</text>'
+    b += f'<rect x="250" y="300" width="34" height="96" rx="12" fill="{GLASS}"/><rect x="250" y="300" width="34" height="18" rx="8" fill="#6E9FC2"/>'
+    b += f'<path d="M185 290 L185 272 L300 272 L300 262 M267 300 L267 280 L292 280 L292 262" fill="none" stroke="#C9A86A" stroke-width="5" stroke-linejoin="round"/>'
+    b += f'<rect x="340" y="300" width="50" height="34" rx="5" fill="#E6E0D7"/><rect x="362" y="305" width="6" height="10" rx="1.5" fill="#1E1C1A"/><rect x="350" y="320" width="11" height="6" rx="1.5" fill="#1E1C1A"/><rect x="369" y="320" width="11" height="6" rx="1.5" fill="#1E1C1A"/>'
+    b += f'<path d="M365 334 Q365 380 220 380" fill="none" stroke="#1E1C1A" stroke-width="4"/>'
+    # mug
+    b += f'<rect x="420" y="176" width="44" height="46" rx="6" fill="{CREAM}"/><path d="M464 186 q18 0 18 14 q0 14 -18 14" fill="none" stroke="{CREAM}" stroke-width="6"/>' + steam([432, 450], 170)
+    return _wrap('Drawing of a boiling water tap with its tank and filter in the cupboard under the sink', svg(b))
+
+
 def toilets():
     b = tiles(0, 0, 584, 340, 40, 20, fill='#3A4A42', line='#2E3B34', bond=True)
     b += f'<rect x="170" y="60" width="244" height="190" fill="{CREAM}"/>'
@@ -482,6 +504,7 @@ MORE = {
     'outside/patios': patios,
     'outside/guttering': guttering,
     'plumbing-fittings/tap-fitting': taps,
+    'plumbing-fittings/boiling-water-taps': boiling_tap,
     'plumbing-fittings/toilet-fitting': toilets,
     'plumbing-fittings/shower-fitting': showers,
     'plumbing-fittings/basins-sinks': basins,
