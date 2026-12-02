@@ -1,4 +1,5 @@
 # Page content for the We Fitt site. Every page's wording is unique to that page.
+from illus import ILLUS
 # Internal links: {{link:slug}}  ·  phone: {{PHONE}} {{TEL}}
 
 CATEGORIES = [
@@ -328,7 +329,7 @@ KITCHEN = {
 <p class="lead">Got a kitchen sitting in boxes? We build it, fit it and finish it, worktops and all. Haven't bought one yet? We'll design, supply and fit it for you.</p>
 <div class="row"><button class="btn btn-go" data-picker="Kitchen fitting">Talk to us on WhatsApp</button><a class="btn btn-line" href="tel:{{{{TEL}}}}">Call {{{{PHONE}}}}</a></div>
 </div>
-{_ph('Finished kitchen photo', 'A kitchen we have fitted goes here.', '400px')}
+{ILLUS['kitchen']()}
 </section>
 <div class="wrap article band" style="padding-top:24px">
 <div class="prose">

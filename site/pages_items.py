@@ -3,6 +3,7 @@ from html import escape
 from pages_content import CATEGORIES, ITEMS, BIG, _faqs, _crumbs
 from items_a import ITEMS_A
 from items_b import ITEMS_B
+from illus import ILLUS
 
 ALL_ITEMS = ITEMS_A + ITEMS_B
 LOOKUP = dict(ITEMS); LOOKUP.update(BIG)
@@ -90,11 +91,14 @@ def item_page(it):
     area_h = f'{it["name"]} in Fulham, Hammersmith and Chelsea' if it.get('plumb') else f'{it["name"]} in Fulham, Hammersmith, Kensington and Chelsea'
     body = _crumbs([(cat['name'], cat['slug']), (it['name'], it['slug'])]) + f'''
 <section class="wrap" style="padding-top:28px">
+<div class="{'item-hero' if it['slug'] in ILLUS else ''}">
 <div class="stack" style="gap:20px;max-width:860px">
 <p class="kicker">{escape(cat['name'])} · {areas_kicker}</p>
 <h1 class="h-xl">{escape(it['h1'])}</h1>
 <p class="lead">{escape(it['lead'])}</p>
 <div class="row"><button class="btn btn-go" data-picker="{escape(it['job'])}">Talk to us on WhatsApp</button><a class="btn btn-line" href="tel:{{{{TEL}}}}">Call {{{{PHONE}}}}</a></div>
+</div>
+{ILLUS[it['slug']]() if it['slug'] in ILLUS else ''}
 </div>
 <div class="facts" style="margin-top:32px">{facts}</div>
 </section>
