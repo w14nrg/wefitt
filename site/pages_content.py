@@ -159,7 +159,7 @@ HOME = {
     'body': f'''
 <section class="wrap hero">
 <div class="stack" style="gap:22px">
-<h1 class="tag">Kitchens, bathrooms and anything in between<span class="tag-sub"> · Fitted across Fulham, London &amp; Surrey</span></h1>
+<h1 class="tag">Bathrooms, kitchens and anything in between<span class="tag-sub"> · Fitted across Fulham, London &amp; Surrey</span></h1>
 <p class="big" aria-hidden="true">We fit<span class="dots"><span>.</span><span>.</span><span>.</span></span><br><span class="rotor"><span class="word" data-words='["kitchens","bathrooms","en-suites","doors","loft windows","bike stores","almost anything"]'>kitchens</span><span class="caret"></span></span></p>
 <p class="sr-only">We fit kitchens, bathrooms, en-suites, doors, loft windows, bike stores and almost anything else.</p>
 <p class="lead">Bought it already? We'll fit it. Starting from scratch? We'll design, supply and fit it. Pass the shop on your way to work? We'll come to your home, wherever you live in London or Surrey.</p>
