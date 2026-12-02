@@ -68,7 +68,7 @@ def staircase():
         steps += f'<rect x="{x + 6}" y="{y - 2}" width="{run - 10}" height="{rise}" fill="{O}" opacity=".85"/>'
     top_x = sx + n * run; top_y = sy - n * rise
     under = f'<path d="M{sx} {sy} L{top_x} {top_y} L{top_x} {sy} Z" fill="#2F2B27"/>'
-    string = f'<path d="M{sx - 6} {sy + 2} L{top_x} {top_y + 10} L{top_x} {top_y + 30} L{sx - 6} {sy + 22} Z" fill="#DDD6CC"/>'
+    string = f'<path d="M{sx - 6} {sy + 2} L{top_x} {top_y + 10} L{top_x} {top_y + 30} L{sx + 22} {sy + 2} L{sx - 6} {sy + 2} Z" fill="#DDD6CC"/>'
     rail_h = 96
     spindles = ''
     for i in range(n):
