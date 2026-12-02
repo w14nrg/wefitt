@@ -152,3 +152,9 @@ CSS = '''
 @media(max-width:900px){.item-hero{grid-template-columns:1fr;gap:28px}}
 @media(prefers-reduced-motion:reduce){.il-glow,.il-steam,.il-drip,.il-ring,.il-flow,.il-fill{animation:none}.il-pop{animation:none;opacity:1}}
 '''
+
+
+def _more():
+    import illus_more
+    ILLUS.update(illus_more.MORE)
+    return illus_more

@@ -1,5 +1,6 @@
 # Page content for the We Fitt site. Every page's wording is unique to that page.
-from illus import ILLUS
+from illus import ILLUS, _more
+_more()
 # Internal links: {{link:slug}}  ·  phone: {{PHONE}} {{TEL}}
 
 CATEGORIES = [
@@ -304,7 +305,7 @@ HOME = {
 <p class="muted">Covering Fulham, Hammersmith, Kensington, Chelsea and the areas around them: Parsons Green, Putney, Wandsworth, West Kensington, Earl's Court and Barons Court.</p>
 <div class="row"><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=287+Munster+Road+London+SW6+6BW">Open in Google Maps</a></div>
 </div>
-{_ph('Map of Munster Road', 'A simple drawn map of the shop and nearby streets goes here.', '320px')}
+{ILLUS['map']()}
 </div>
 </section>
 '''}
@@ -411,7 +412,7 @@ BATHROOM = {
 <p class="lead">You've chosen the suite and now you need it fitted properly. Or you're starting from nothing. Either way it's the same team, from stripping out the old bathroom to the last bead of sealant.</p>
 <div class="row"><button class="btn btn-go" data-picker="Bathroom fitting">Talk to us on WhatsApp</button><a class="btn btn-line" href="tel:{{{{TEL}}}}">Call {{{{PHONE}}}}</a></div>
 </div>
-{_ph('Finished bathroom photo', 'A bathroom we have fitted goes here.', '400px')}
+{ILLUS['bathroom']()}
 </section>
 <div class="wrap article band" style="padding-top:24px">
 <div class="prose">
@@ -490,7 +491,7 @@ ENSUITE = {
 <p class="lead">A shower room in the bedroom changes how a house works in the morning. We find the space, solve the drainage, build the walls and fit it out.</p>
 <div class="row"><button class="btn btn-go" data-picker="En-suite fitting">Talk to us on WhatsApp</button><a class="btn btn-line" href="tel:{{{{TEL}}}}">Call {{{{PHONE}}}}</a></div>
 </div>
-{_ph('En-suite photo', 'An en-suite we have built goes here.', '400px')}
+{ILLUS['ensuite']()}
 </section>
 <div class="wrap article band" style="padding-top:24px">
 <div class="prose">
@@ -557,7 +558,7 @@ STORES = {
 <p class="lead">Wheelie bins on show and bikes in the hallway are a London front-garden problem. We build timber stores to measure, with lockable doors and an optional roof of growing sedum.</p>
 <div class="row"><a class="btn btn-go" href="#builder">Design your store</a><a class="btn btn-line" href="tel:{{{{TEL}}}}">Call {{{{PHONE}}}}</a></div>
 </div>
-{_ph('Bike / bin store photo', 'Your first finished store with its green roof goes here.', '400px').replace('class="ph"', 'class="ph" style="background:#2A2622;border-color:#6B6259"')}
+{ILLUS['bin-store']()}
 </section>
 
 <section class="wrap" id="builder" aria-labelledby="builder-title">

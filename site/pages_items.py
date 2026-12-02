@@ -3,7 +3,8 @@ from html import escape
 from pages_content import CATEGORIES, ITEMS, BIG, _faqs, _crumbs
 from items_a import ITEMS_A
 from items_b import ITEMS_B
-from illus import ILLUS
+from illus import ILLUS, _more
+CAT_ILLUS = _more().CATS
 
 ALL_ITEMS = ITEMS_A + ITEMS_B
 LOOKUP = dict(ITEMS); LOOKUP.update(BIG)
@@ -136,11 +137,14 @@ def cat_page(slug):
     wt, wd = info['why']
     body = _crumbs([(c['name'], slug)]) + f'''
 <section class="wrap" style="padding-top:28px">
+<div class="item-hero">
 <div class="stack" style="gap:20px;max-width:860px">
 <p class="kicker">{escape(c['name'])} · {'Fulham, Hammersmith &amp; Chelsea' if slug == 'plumbing-fittings' else 'Fulham, London &amp; Surrey'}</p>
 <h1 class="h-xl">{escape(info['h1'])}</h1>
 <p class="lead">{escape(info['lead'])}</p>
 <div class="row"><button class="btn btn-go" data-picker="">Talk to us on WhatsApp</button><a class="btn btn-line" href="tel:{{{{TEL}}}}">Call {{{{PHONE}}}}</a></div>
+</div>
+{CAT_ILLUS[slug]() if slug in CAT_ILLUS else ''}
 </div>
 </section>
 <section class="wrap band"><div class="grid">{cards}</div></section>
