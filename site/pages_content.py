@@ -219,6 +219,7 @@ HOME = {
 </div>
 <div class="grid">{cat_cards}</div>
 <p class="lead" style="margin-top:28px">Something not on the list? Ask us. If it goes in a home or a garden, chances are we fit it.</p>
+<a class="mini-note reveal" href="{{{{link:bike-and-bin-stores}}}}"><span class="mn-tag">Also</span><span><strong>Bike &amp; bin stores with a living roof.</strong> Built to measure for front and back gardens.</span><span class="mn-go">Have a look &rarr;</span></a>
 </section>
 
 <section class="wrap band" aria-labelledby="ev-title" style="padding-top:0">
@@ -260,31 +261,6 @@ HOME = {
 <p><strong>Grants checked</strong>We'll tell you if a government grant could apply.</p>
 <p><strong>Paperwork done</strong>Tested, certified, notified and set up on the app.</p>
 </div></div>
-</div>
-</section>
-
-<section class="wrap band" aria-labelledby="stores-title" style="padding-top:0">
-<div class="garden garden-grid reveal">
-<div class="g-text stack" style="gap:20px">
-<p class="kicker">New at We Fitt</p>
-<h2 id="stores-title" class="h-l">Bike &amp; bin stores with a living roof</h2>
-<p class="lead" style="color:#D6D0C7">Hide the wheelie bins and lock the bikes away, with a roof of growing sedum on top. Built to measure for Fulham front and back gardens.</p>
-</div>
-<div class="mini-store g-draw" data-store>
-<div class="stage"><svg viewBox="0 0 520 300" role="img" aria-label="Drawing of a bike and bin store"></svg></div>
-<div class="row" style="justify-content:center;gap:16px;margin-top:14px">
-<div class="seg" data-key="roof" aria-label="Roof"><button data-v="Green sedum roof" aria-pressed="true">Green roof</button><button data-v="Plain roof" aria-pressed="false">Plain roof</button></div>
-<div class="seg" data-key="mix" aria-label="What goes in it"><button data-v="Bikes" aria-pressed="false">Bikes</button><button data-v="Bins" aria-pressed="false">Bins</button><button data-v="Both" aria-pressed="true">Both</button></div>
-</div>
-</div>
-<div class="g-extra stack" style="gap:20px"><div class="ticks">
-<p><strong>Built to measure</strong>Made on site to fit your space.</p>
-<p><strong>Bikes, bins or both</strong>Lockable doors, room for what you need.</p>
-<p><strong>Green roof option</strong>Sedum planting that softens the look.</p>
-<p><strong>Planning checked</strong>We check what your street needs first.</p>
-</div>
-<div class="row"><a class="btn btn-go" href="{{{{link:bike-and-bin-stores}}}}">Design your store</a></div>
-</div>
 </div>
 </section>
 
