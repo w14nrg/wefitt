@@ -296,3 +296,22 @@ a{color:var(--copper)}a:hover{color:#E0A56B}
 .mn-tag{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#FF7900}
 .mn-go{margin-left:auto;color:#FF7900;font-weight:700;white-space:nowrap}
 @media(max-width:600px){.mini-note{flex-wrap:wrap}.mn-go{margin-left:0}}
+
+/* "New at We Fitt": two cards side by side */
+.new-pair{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.new-card{display:flex;flex-direction:column;gap:14px;border-radius:24px;padding:clamp(20px,3vw,32px);border:1px solid}
+.new-card h3{font-size:clamp(22px,2.4vw,28px);line-height:1.15;margin:4px 0 0}
+.new-card p{margin:0;line-height:1.55}
+.new-card .row{margin-top:auto;padding-top:6px}
+.nc-draw{border-radius:16px;overflow:hidden;aspect-ratio:16/9}
+.nc-draw svg{width:100%;height:100%;display:block}
+.nc-draw .illus{margin:0;height:100%}
+.nc-ev{background:#121A22;border-color:#23313F;color:#EAF1F6}.nc-ev p{color:#C9D5DE}.nc-ev .nc-draw{background:#0E1419;padding:10px}
+.nc-tap{background:#F4EFE6;border-color:#E2DBCF;color:#141414}.nc-tap p{color:#3A3530}
+.new-card .btn-line{border-color:currentColor;color:inherit}
+@media(max-width:820px){.new-pair{grid-template-columns:1fr}}
+.brand-chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 10px}
+.il-fizz{animation:ilfizz 2.4s ease-in infinite}
+@keyframes ilfizz{0%{transform:translateY(0);opacity:0}20%{opacity:1}100%{transform:translateY(-26px);opacity:0}}
+@media(prefers-reduced-motion:reduce){.il-fizz{animation:none}}
+@media(max-width:600px){.picker-fab{right:12px;bottom:12px;padding:10px 16px;font-size:14px}body{padding-bottom:64px}}
