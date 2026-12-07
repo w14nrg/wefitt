@@ -282,7 +282,6 @@ HOME = {
 <p class="lead">287 Munster Road, Fulham, London SW6 6BW</p>
 <p class="muted">Mon–Fri 7am–8pm · Sat 8am–6pm · Sun 10am–6pm</p>
 <p class="muted">Covering Fulham, Hammersmith, Kensington, Chelsea and the areas around them: Parsons Green, Putney, Wandsworth, West Kensington, Earl's Court and Barons Court.</p>
-<div class="row"><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=287+Munster+Road+London+SW6+6BW">Open in Google Maps</a></div>
 </div>
 {ILLUS['map']()}
 </div>
@@ -632,7 +631,7 @@ CONTACT = {
 <div><b>Call or WhatsApp</b><span><a href="tel:{{{{TEL}}}}">{{{{PHONE}}}}</a></span></div>
 <div><b>Address</b><span>287 Munster Road<br>London SW6 6BW</span></div>
 </div>
-<div class="row"><button class="btn btn-go" data-picker="">WhatsApp us</button><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=287+Munster+Road+London+SW6+6BW">Open in Google Maps</a></div>
+<div class="row"><button class="btn btn-go" data-picker="">WhatsApp us</button></div>
 </div>
 <div class="side-box">
 <h2 class="h-m" style="margin-bottom:12px">Opening hours</h2>
