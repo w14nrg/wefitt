@@ -14,7 +14,7 @@ CATEGORIES = [
         ('Bike & bin stores', 'bike-and-bin-stores'), ('Fencing & gates', 'outside/fencing-gates'), ('Decking', 'outside/decking'),
         ('Sheds & summer houses', 'outside/sheds-summer-houses'), ('Patios', 'outside/patios'), ('Guttering', 'outside/guttering')]},
     {'name': 'Plumbing & bathroom fittings', 'slug': 'plumbing-fittings', 'parts': [
-        ('Taps', 'plumbing-fittings/tap-fitting'), ('Boiling taps & filters', 'plumbing-fittings/boiling-water-taps'), ('Toilets', 'plumbing-fittings/toilet-fitting'), ('Showers', 'plumbing-fittings/shower-fitting'),
+        ('Taps', 'plumbing-fittings/tap-fitting'), ('Boiling & sparkling taps', 'plumbing-fittings/boiling-water-taps'), ('Toilets', 'plumbing-fittings/toilet-fitting'), ('Showers', 'plumbing-fittings/shower-fitting'),
         ('Basins & sinks', 'plumbing-fittings/basins-sinks'), ('Radiators & towel rails', 'plumbing-fittings/radiators-towel-rails'),
         ('Mirrors & cabinets', 'plumbing-fittings/mirrors-cabinets'), ('Appliance fitting', 'plumbing-fittings/appliance-fitting')]},
     {'name': 'Floors, walls & tiling', 'slug': 'floors-walls-tiling', 'parts': [
@@ -260,9 +260,9 @@ HOME = {
 <div class="nc-draw" aria-hidden="true">
 {ILLUS['plumbing-fittings/boiling-water-taps']().replace('<svg ', '<svg preserveAspectRatio="xMidYMax slice" ', 1)}
 </div>
-<h3>Boiling taps, filters &amp; softeners</h3>
-<p>London water is hard. Get boiling water straight from the tap, filtered water for drinking, or a softener to stop limescale through the house. Bought a Quooker? We'll fit it.</p>
-<div class="row"><a class="btn btn-go" href="{{{{link:plumbing-fittings/boiling-water-taps}}}}">Boiling taps &amp; filters</a><a class="btn btn-line" href="https://wa.me/442073860000?text=Hi%20We%20Fitt%2C%20I%27m%20interested%20in%20a%20boiling%20water%20tap%20or%20filter." rel="noopener">WhatsApp us</a></div>
+<h3>Boiling &amp; sparkling water taps</h3>
+<p>Boiling, chilled and sparkling water straight from the tap, plus filters and softeners for London's hard water. Quooker, Grohe, Zip, InSinkErator, Franke, Abode and more. Bought one already? We'll fit it.</p>
+<div class="row"><a class="btn btn-go" href="{{{{link:plumbing-fittings/boiling-water-taps}}}}">Boiling &amp; sparkling taps</a><a class="btn btn-line" href="https://wa.me/442073860000?text=Hi%20We%20Fitt%2C%20I%27m%20interested%20in%20a%20boiling%20or%20sparkling%20water%20tap." rel="noopener">WhatsApp us</a></div>
 </article>
 </div>
 </section>

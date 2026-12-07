@@ -281,7 +281,11 @@ def boiling_tap():
     b += f'<path d="M365 334 Q365 380 220 380" fill="none" stroke="#1E1C1A" stroke-width="4"/>'
     # mug
     b += f'<rect x="420" y="176" width="44" height="46" rx="6" fill="{CREAM}"/><path d="M464 186 q18 0 18 14 q0 14 -18 14" fill="none" stroke="{CREAM}" stroke-width="6"/>' + steam([432, 450], 170)
-    return _wrap('Drawing of a boiling water tap with its tank and filter in the cupboard under the sink', svg(b))
+    # sparkling glass and CO2 bottle
+    b += f'<path d="M490 168 L530 168 L525 222 L495 222 Z" fill="{GLASS}" opacity=".55"/><path d="M490 168 L530 168" stroke="#E9F3FA" stroke-width="2"/>'
+    b += ''.join(f'<circle class="il-fizz" style="animation-delay:{d}s" cx="{x}" cy="{y}" r="2.4" fill="#fff"/>' for x, y, d in ((500, 210, 0), (510, 196, .5), (518, 206, 1), (506, 184, 1.5), (515, 178, 2)))
+    b += f'<rect x="300" y="330" width="22" height="66" rx="10" fill="#5B6670"/><rect x="304" y="322" width="14" height="10" rx="3" fill="#3A4148"/><text x="311" y="370" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="800" fill="#E9F3FA" transform="rotate(-90 311 366)">CO2</text>'
+    return _wrap('Drawing of a boiling and sparkling water tap, with its tank, filter and CO2 bottle in the cupboard under the sink', svg(b))
 
 
 def toilets():
