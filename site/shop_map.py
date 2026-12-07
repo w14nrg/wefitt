@@ -146,14 +146,14 @@ def _figure(c, flip=False):
 
 def _bubble(text, side=0, q=False):
     """Speech bubble sitting above a figure. side: -1 bubble to the left, 1 to the right, 0 centred."""
-    w = len(text) * 6.2 + 14
+    w = len(text) * 7.4 + 16
     x = {-1: -w + 14, 0: -w / 2, 1: -14}[side]
     tail = 0 if side == 0 else (-6 if side == -1 else 6)
     fill = O if q else CREAM
     ink = '#141414'
-    return (f'<g transform="translate(0 -28)"><rect x="{x:.1f}" y="-18" width="{w:.1f}" height="18" rx="9" fill="{fill}"/>'
+    return (f'<g transform="translate(0 -28)"><rect x="{x:.1f}" y="-21" width="{w:.1f}" height="21" rx="10.5" fill="{fill}"/>'
             f'<path d="M{tail - 4} -1 L{tail + 4} -1 L{tail} 6 Z" fill="{fill}"/>'
-            f'<text x="{x + w / 2:.1f}" y="-5.5" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="{ink}">{text}</text></g>')
+            f'<text x="{x + w / 2:.1f}" y="-6" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="{ink}">{text}</text></g>')
 
 
 def _show(times, dur=DUR):
@@ -235,7 +235,7 @@ def _scene():
     # 2: comes up Strode Road, into the shop, out and away
     p = _offset(strode, 7) + [(507, 301), (514, 318), (521, 336), (525, 348)] + door_in[1:]
     s += _mover(p, [(0, 0), (4, 0), (14, 1), (22, 1), (DUR, 0)], _figure(PEOPLE_COL[1]),
-                bubbles=[('Do they fit EV chargers?', 8, 12.5, 1, True), ('They do!', 23, 26, 1, False)],
+                bubbles=[('Do they fit EV chargers?', 4.5, 8, 1, True), ('They do!', 23, 26, 1, False)],
                 hide=[(14, 22)])
     # 3: comes up Munster Road from the south, crosses, goes in
     p = _offset(list(reversed(mun_s)), -9)[:-1] + [(531, 360), (DOOR[0] + 3, DOOR[1] + 1)] + door_in[1:]
@@ -245,11 +245,11 @@ def _scene():
     # 4: commuter walking along Dawes Road, straight past and off the map
     p = _offset(dawes, 9)
     s += _mover(list(reversed(p)), [(0, 0), (DUR, 1)], _figure(PEOPLE_COL[4]),
-                bubbles=[('Wait, they come to Wimbledon?', 9, 14, 0, True)])
+                bubbles=[('Wait, they come to Wimbledon?', 18, 23, -1, True)])
     # 5: someone up Chaldon Road heading to the shop
     p = _offset(list(reversed(chaldon)), 8)[:-1] + [(546, 366), (531, 356), (DOOR[0] + 2, DOOR[1] - 2)] + door_in[1:]
     s += _mover(p, [(0, 0), (16, 1), (24, 1), (DUR, 0)], _figure(PEOPLE_COL[5]),
-                bubbles=[('Can they hang my doors?', 2, 6.5, -1, True)], hide=[(16, 24)])
+                bubbles=[('Can you hang doors?', 12.5, 15.5, 1, True)], hide=[(16, 24)])
     # 6: dog walker on Lillie Road
     p = _offset(lil_e, 9)
     s += _mover(p, [(0, 0), (DUR, 1)], _figure(PEOPLE_COL[6]))

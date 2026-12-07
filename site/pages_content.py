@@ -602,7 +602,7 @@ ABOUT = {
 <h1 class="h-xl">Same team, same shop</h1>
 <p class="lead">We Fitt is the fitting side of En-Suites &amp; Bathrooms. The shop at 287 Munster Road, the people who answer the phone and the team who turn up are all the same.</p>
 </div>
-{_ph('Photo of Nicholas', 'A photo of Nicholas in the shop goes here.', '400px')}
+{ILLUS['shop']()}
 </section>
 <div class="wrap band" style="padding-top:24px">
 <div class="prose" style="max-width:760px">
