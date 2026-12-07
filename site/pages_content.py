@@ -14,7 +14,7 @@ CATEGORIES = [
         ('Bike & bin stores', 'bike-and-bin-stores'), ('Fencing & gates', 'outside/fencing-gates'), ('Decking', 'outside/decking'),
         ('Sheds & summer houses', 'outside/sheds-summer-houses'), ('Patios', 'outside/patios'), ('Guttering', 'outside/guttering')]},
     {'name': 'Plumbing & bathroom fittings', 'slug': 'plumbing-fittings', 'parts': [
-        ('Taps', 'plumbing-fittings/tap-fitting'), ('Toilets', 'plumbing-fittings/toilet-fitting'), ('Showers', 'plumbing-fittings/shower-fitting'),
+        ('Taps', 'plumbing-fittings/tap-fitting'), ('Boiling & sparkling taps', 'plumbing-fittings/boiling-water-taps'), ('Toilets', 'plumbing-fittings/toilet-fitting'), ('Showers', 'plumbing-fittings/shower-fitting'),
         ('Basins & sinks', 'plumbing-fittings/basins-sinks'), ('Radiators & towel rails', 'plumbing-fittings/radiators-towel-rails'),
         ('Mirrors & cabinets', 'plumbing-fittings/mirrors-cabinets'), ('Appliance fitting', 'plumbing-fittings/appliance-fitting')]},
     {'name': 'Floors, walls & tiling', 'slug': 'floors-walls-tiling', 'parts': [
@@ -222,16 +222,13 @@ HOME = {
 <a class="mini-note reveal" href="{{{{link:bike-and-bin-stores}}}}"><span class="mn-tag">Also</span><span><strong>Bike &amp; bin stores with a living roof.</strong> Built to measure for front and back gardens.</span><span class="mn-go">Have a look &rarr;</span></a>
 </section>
 
-<section class="wrap band" aria-labelledby="ev-title" style="padding-top:0">
-<div class="ev-band reveal">
-<div class="ev-text stack" style="gap:18px">
-<p class="kicker">New at We Fitt</p>
-<h2 id="ev-title" class="h-l">EV chargers fitted at home</h2>
-<p class="lead">Charge overnight on cheap home electricity. Smart 7kW chargers on their own circuit, on the house wall or on a post by the front wall.</p>
-<div class="row"><a class="btn btn-go" href="{{{{link:electrics/ev-chargers}}}}">EV chargers</a><a class="btn btn-line ev-wa" href="https://wa.me/442073860000?text=Hi%20We%20Fitt%2C%20I%27m%20interested%20in%20an%20EV%20charger." rel="noopener">Talk to us on WhatsApp</a></div>
-</div>
-<div class="ev-draw" aria-hidden="true">
-<svg viewBox="0 0 560 300" role="img">
+<section class="wrap band" aria-labelledby="new-title" style="padding-top:0">
+<p class="kicker reveal">New at We Fitt</p>
+<h2 id="new-title" class="h-l reveal" style="margin:10px 0 26px">Two new things we fit</h2>
+<div class="new-pair">
+<article class="new-card nc-ev reveal">
+<div class="nc-draw" aria-hidden="true">
+<svg viewBox="0 0 560 300" preserveAspectRatio="xMidYMid slice" role="img">
 <rect x="300" y="20" width="240" height="210" rx="4" fill="#9a5b43"/>
 <g fill="#874d38"><rect x="300" y="20" width="240" height="2"/><rect x="300" y="38" width="240" height="2"/><rect x="300" y="56" width="240" height="2"/><rect x="300" y="74" width="240" height="2"/><rect x="300" y="92" width="240" height="2"/><rect x="300" y="110" width="240" height="2"/><rect x="300" y="128" width="240" height="2"/><rect x="300" y="146" width="240" height="2"/><rect x="300" y="164" width="240" height="2"/><rect x="300" y="182" width="240" height="2"/><rect x="300" y="200" width="240" height="2"/><rect x="300" y="218" width="240" height="2"/></g>
 <rect x="330" y="60" width="70" height="90" rx="3" fill="#cfe3ef"/><rect x="333" y="63" width="64" height="40" fill="#e6f1f7"/>
@@ -255,12 +252,18 @@ HOME = {
 <g class="ev-batt" transform="translate(120 70)"><rect x="0" y="0" width="80" height="36" rx="7" fill="none" stroke="#F2EEE8" stroke-width="3"/><rect x="80" y="11" width="6" height="14" rx="2" fill="#F2EEE8"/><rect class="ev-fill" x="5" y="5" width="70" height="26" rx="4" fill="#FF7900"/></g>
 </svg>
 </div>
-<div class="ev-extra"><div class="ticks">
-<p><strong>Driveway or front garden</strong>On the house wall or a post, with the cable kept tidy.</p>
-<p><strong>Street parking?</strong>Pavement cable channels, where your council allows them.</p>
-<p><strong>Grants checked</strong>We'll tell you if a government grant could apply.</p>
-<p><strong>Paperwork done</strong>Tested, certified, notified and set up on the app.</p>
-</div></div>
+<h3>EV chargers fitted at home</h3>
+<p>Charge overnight on cheap home electricity. Smart 7kW chargers on their own circuit, on the house wall or a post by the front wall. Street parking? Ask about pavement cable channels.</p>
+<div class="row"><a class="btn btn-go" href="{{{{link:electrics/ev-chargers}}}}">EV chargers</a><a class="btn btn-line" href="https://wa.me/442073860000?text=Hi%20We%20Fitt%2C%20I%27m%20interested%20in%20an%20EV%20charger." rel="noopener">WhatsApp us</a></div>
+</article>
+<article class="new-card nc-tap reveal">
+<div class="nc-draw" aria-hidden="true">
+{ILLUS['plumbing-fittings/boiling-water-taps']().replace('<svg ', '<svg preserveAspectRatio="xMidYMax slice" ', 1)}
+</div>
+<h3>Boiling &amp; sparkling water taps</h3>
+<p>Boiling, chilled and sparkling water straight from the tap, plus filters and softeners for London's hard water. Quooker, Grohe, Zip, InSinkErator, Franke, Abode and more. Bought one already? We'll fit it.</p>
+<div class="row"><a class="btn btn-go" href="{{{{link:plumbing-fittings/boiling-water-taps}}}}">Boiling &amp; sparkling taps</a><a class="btn btn-line" href="https://wa.me/442073860000?text=Hi%20We%20Fitt%2C%20I%27m%20interested%20in%20a%20boiling%20or%20sparkling%20water%20tap." rel="noopener">WhatsApp us</a></div>
+</article>
 </div>
 </section>
 
@@ -599,7 +602,7 @@ ABOUT = {
 <h1 class="h-xl">Same team, same shop</h1>
 <p class="lead">We Fitt is the fitting side of En-Suites &amp; Bathrooms. The shop at 287 Munster Road, the people who answer the phone and the team who turn up are all the same.</p>
 </div>
-{_ph('Photo of Nicholas', 'A photo of Nicholas in the shop goes here.', '400px')}
+{ILLUS['shop']()}
 </section>
 <div class="wrap band" style="padding-top:24px">
 <div class="prose" style="max-width:760px">

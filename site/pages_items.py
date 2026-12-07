@@ -86,6 +86,11 @@ def item_page(it):
     steps = ''.join(f'<h3>{i}. {escape(t)}</h3><p>{escape(d)}</p>' for i, (t, d) in enumerate(it['steps'], 1))
     ct, cl = it['check']
     check = f'<div class="check"><h3>{escape(ct)}</h3><ul>' + ''.join(f'<li>{escape(x)}</li>' for x in cl) + '</ul></div>'
+    brands = ''
+    if it.get('brands'):
+        bt, bl, bn = it['brands']
+        brands = (f'<h2>{escape(bt)}</h2><div class="brand-chips">' + ''.join(f'<span class="chip">{escape(b)}</span>' for b in bl)
+                  + f'</div><p class="muted" style="font-size:15px">{escape(bn)}</p>')
     rules = f'<h2>Rules and regulations</h2><p>{escape(it["rules"])}</p>' if it.get('rules') else ''
     faqs = [(escape(q), escape(a)) for q, a in it['faqs']]
     name_l = it['name'][0].lower() + it['name'][1:]
@@ -107,6 +112,7 @@ def item_page(it):
 <div class="prose">
 <h2>What we fit</h2>
 <ul>{types}</ul>
+{brands}
 <h2>What's involved, step by step</h2>
 {steps}
 {check}

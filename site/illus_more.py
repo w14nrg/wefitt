@@ -262,6 +262,53 @@ def taps():
     return _wrap('Drawing of a new mixer tap running', svg(b))
 
 
+def boiling_tap():
+    b = tiles(0, 0, 584, 230, 40, 20, fill='#2F3B44', line='#3A4852', bond=True)
+    b += f'<rect y="222" width="584" height="20" fill="{OAK}"/><rect y="242" width="584" height="178" fill="{UNIT}"/>'
+    # sink
+    b += f'<path d="M150 222 L150 250 Q150 262 162 262 L330 262 Q342 262 342 250 L342 222 Z" fill="#B9C0C6"/><rect x="146" y="218" width="200" height="6" rx="3" fill="#D7DCE0"/>'
+    # tap with steam
+    b += f'<rect x="300" y="110" width="16" height="110" rx="7" fill="{STEEL}"/><path d="M308 118 Q308 78 266 78 L250 78" fill="none" stroke="{STEEL}" stroke-width="14" stroke-linecap="round"/>'
+    b += f'<rect x="316" y="150" width="30" height="10" rx="5" fill="{O}"/><rect x="316" y="182" width="24" height="9" rx="4.5" fill="{STEEL}"/>'
+    b += f'<line class="il-flow" x1="250" y1="88" x2="250" y2="236" stroke="#E9F3FA" stroke-width="6" stroke-linecap="round" opacity=".85"/>'
+    b += steam([230, 250, 270], 150) + steam([240, 262], 110)
+    # cupboard cut away
+    b += f'<rect x="120" y="262" width="300" height="146" rx="6" fill="#141311"/>'
+    b += f'<rect x="150" y="290" width="70" height="106" rx="18" fill="#3A3530"/><rect class="il-glow" x="160" y="318" width="50" height="8" rx="4" fill="{O}"/><text x="185" y="356" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="800" fill="#F4EFE6">100°</text>'
+    b += f'<rect x="250" y="300" width="34" height="96" rx="12" fill="{GLASS}"/><rect x="250" y="300" width="34" height="18" rx="8" fill="#6E9FC2"/>'
+    b += f'<path d="M185 290 L185 272 L300 272 L300 262 M267 300 L267 280 L292 280 L292 262" fill="none" stroke="#C9A86A" stroke-width="5" stroke-linejoin="round"/>'
+    b += f'<rect x="340" y="300" width="50" height="34" rx="5" fill="#E6E0D7"/><rect x="362" y="305" width="6" height="10" rx="1.5" fill="#1E1C1A"/><rect x="350" y="320" width="11" height="6" rx="1.5" fill="#1E1C1A"/><rect x="369" y="320" width="11" height="6" rx="1.5" fill="#1E1C1A"/>'
+    b += f'<path d="M365 334 Q365 380 220 380" fill="none" stroke="#1E1C1A" stroke-width="4"/>'
+    # mug
+    b += f'<rect x="420" y="176" width="44" height="46" rx="6" fill="{CREAM}"/><path d="M464 186 q18 0 18 14 q0 14 -18 14" fill="none" stroke="{CREAM}" stroke-width="6"/>' + steam([432, 450], 170)
+    # sparkling glass and CO2 bottle
+    b += f'<path d="M490 168 L530 168 L525 222 L495 222 Z" fill="{GLASS}" opacity=".55"/><path d="M490 168 L530 168" stroke="#E9F3FA" stroke-width="2"/>'
+    b += ''.join(f'<circle class="il-fizz" style="animation-delay:{d}s" cx="{x}" cy="{y}" r="2.4" fill="#fff"/>' for x, y, d in ((500, 210, 0), (510, 196, .5), (518, 206, 1), (506, 184, 1.5), (515, 178, 2)))
+    b += f'<rect x="300" y="330" width="22" height="66" rx="10" fill="#5B6670"/><rect x="304" y="322" width="14" height="10" rx="3" fill="#3A4148"/><text x="311" y="370" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="800" fill="#E9F3FA" transform="rotate(-90 311 366)">CO2</text>'
+    return _wrap('Drawing of a boiling and sparkling water tap, with its tank, filter and CO2 bottle in the cupboard under the sink', svg(b))
+
+
+def shop_front():
+    b = sky(150, clouds=True)
+    b += bricks(0, 40, 584, 300)
+    b += f'<rect x="40" y="70" width="504" height="64" rx="4" fill="#141414"/><rect x="40" y="128" width="504" height="6" fill="{O}"/>'
+    b += f'<text x="292" y="114" text-anchor="middle" font-family="sans-serif" font-size="34" font-weight="800" fill="{CREAM}">We Fitt<tspan fill="{O}">…</tspan></text>'
+    b += f'<rect x="40" y="134" width="504" height="206" fill="#141414"/>'
+    # window with things we fit
+    b += f'<rect x="56" y="150" width="300" height="176" rx="3" fill="#2A3A44"/><line x1="206" y1="150" x2="206" y2="326" stroke="#141414" stroke-width="6"/>'
+    b += f'<rect x="80" y="200" width="16" height="70" rx="7" fill="{STEEL}"/><path d="M88 206 Q88 180 112 180 L120 180" fill="none" stroke="{STEEL}" stroke-width="10" stroke-linecap="round"/><rect x="66" y="270" width="80" height="8" fill="{OAK}"/>'
+    b += f'<rect x="146" y="186" width="44" height="92" rx="2" fill="{OAK}"/><circle cx="182" cy="234" r="3" fill="{O}"/>'
+    b += f'<path d="M230 300 L230 240 Q230 222 250 222 L300 222 Q320 222 320 240 L320 300 Z" fill="#F4F0EA"/><rect x="222" y="296" width="106" height="12" rx="4" fill="#E6E0D7"/>'
+    b += f'<rect x="252" y="170" width="46" height="40" rx="4" fill="{O}" class="il-glow"/><text x="275" y="196" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="800" fill="#141414">OPEN</text>'
+    b += sheen('M56 150 L356 150 L356 326 L56 326 Z')
+    # door
+    b += f'<rect x="380" y="150" width="148" height="190" fill="#1E1C1A"/><rect x="394" y="162" width="120" height="178" fill="{O}"/><rect x="408" y="176" width="92" height="96" rx="3" fill="#2A3A44"/><circle cx="500" cy="300" r="5" fill="#141414"/>'
+    b += f'<text x="454" y="232" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="800" fill="{CREAM}">287</text>'
+    b += f'<rect y="340" width="584" height="80" fill="#4A453F"/><rect y="340" width="584" height="8" fill="#5A544D"/>'
+    b += plant(30, 344, 1.1) + plant(556, 344, 1.1)
+    return _wrap('Drawing of the We Fitt shop front at 287 Munster Road', svg(b))
+
+
 def toilets():
     b = tiles(0, 0, 584, 340, 40, 20, fill='#3A4A42', line='#2E3B34', bond=True)
     b += f'<rect x="170" y="60" width="244" height="190" fill="{CREAM}"/>'
@@ -482,6 +529,8 @@ MORE = {
     'outside/patios': patios,
     'outside/guttering': guttering,
     'plumbing-fittings/tap-fitting': taps,
+    'plumbing-fittings/boiling-water-taps': boiling_tap,
+    'shop': shop_front,
     'plumbing-fittings/toilet-fitting': toilets,
     'plumbing-fittings/shower-fitting': showers,
     'plumbing-fittings/basins-sinks': basins,
