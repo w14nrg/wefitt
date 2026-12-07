@@ -660,6 +660,7 @@ PRIVACY = {
 <p style="margin-top:16px">We Fitt is a trading name of En-Suites &amp; Bathrooms Ltd, 287 Munster Road, London SW6 6BW, which is responsible for your information.</p>
 <h2>What this website collects</h2>
 <p>This website doesn't use advertising or tracking cookies. When you use the "What needs fitting?" picker or the store designer, your choices stay in your browser until you press send. Then WhatsApp opens with the message, and you decide whether to send it.</p>
+<p>To see how the site is used, each page visit sends us the page address, the website you came from, your device and browser type, a rough area worked out from your connection, and how long you stayed. Nothing is stored on your device and your full IP address is not kept.</p>
 <h2>When you contact us</h2>
 <p>If you message or call us, we use your name, number, address and job details to reply, price and carry out the work, and keep them for as long as we need to for the job, guarantees and our accounts. WhatsApp is run by Meta, and its own privacy policy applies to messages sent through it.</p>
 <h2>Your rights</h2>

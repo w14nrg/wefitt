@@ -226,6 +226,7 @@ def render(page, mode):
 {footer(depth, mode)}
 {picker()}
 <script src="{asset('site.js', depth)}"></script>
+<script src="{asset('live.js', depth)}" defer></script>
 </body>
 </html>
 '''
