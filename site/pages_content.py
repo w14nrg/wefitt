@@ -292,7 +292,7 @@ HOME = {
 <div class="stack reveal">
 <h2 id="visit-title" class="h-l">Pop into the shop</h2>
 <p class="lead">287 Munster Road, Fulham, London SW6 6BW</p>
-<p class="muted">Mon–Fri 7am–8pm · Sat 8am–6pm · Sun 10am–6pm</p>
+<p class="muted">Mon–Fri 8am–6pm · Sat &amp; Sun by appointment</p>
 <p class="muted">Covering Fulham, Hammersmith, Kensington, Chelsea and the areas around them: Parsons Green, Putney, Wandsworth, West Kensington, Earl's Court and Barons Court.</p>
 </div>
 {ILLUS['map']()}
@@ -648,9 +648,9 @@ CONTACT = {
 <div class="side-box">
 <h2 class="h-m" style="margin-bottom:12px">Opening hours</h2>
 <table style="width:100%;border-collapse:collapse;font-size:16px">
-<tr><td style="padding:8px 0;border-bottom:1px solid var(--black-3)">Monday – Friday</td><td style="text-align:right;border-bottom:1px solid var(--black-3)">7am – 8pm</td></tr>
-<tr><td style="padding:8px 0;border-bottom:1px solid var(--black-3)">Saturday</td><td style="text-align:right;border-bottom:1px solid var(--black-3)">8am – 6pm</td></tr>
-<tr><td style="padding:8px 0">Sunday</td><td style="text-align:right">10am – 6pm</td></tr>
+<tr><td style="padding:8px 0;border-bottom:1px solid var(--black-3)">Monday – Friday</td><td style="text-align:right;border-bottom:1px solid var(--black-3)">8am – 6pm</td></tr>
+<tr><td style="padding:8px 0;border-bottom:1px solid var(--black-3)">Saturday</td><td style="text-align:right;border-bottom:1px solid var(--black-3)">By appointment</td></tr>
+<tr><td style="padding:8px 0">Sunday</td><td style="text-align:right">By appointment</td></tr>
 </table>
 <p class="open-badge" style="margin-top:14px"><i aria-hidden="true"></i><span>Shop hours</span></p>
 </div>

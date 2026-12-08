@@ -76,9 +76,7 @@ def schema(page):
         'address': {'@type': 'PostalAddress', 'streetAddress': '287 Munster Road', 'addressLocality': 'London',
                     'addressRegion': 'Fulham', 'postalCode': 'SW6 6BW', 'addressCountry': 'GB'},
         'openingHoursSpecification': [
-            {'@type': 'OpeningHoursSpecification', 'dayOfWeek': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], 'opens': '07:00', 'closes': '20:00'},
-            {'@type': 'OpeningHoursSpecification', 'dayOfWeek': 'Saturday', 'opens': '08:00', 'closes': '18:00'},
-            {'@type': 'OpeningHoursSpecification', 'dayOfWeek': 'Sunday', 'opens': '10:00', 'closes': '18:00'},
+            {'@type': 'OpeningHoursSpecification', 'dayOfWeek': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], 'opens': '08:00', 'closes': '18:00'},
         ],
         'areaServed': ['Fulham', 'Hammersmith', 'Kensington', 'Chelsea', 'Parsons Green', 'Putney', 'Wandsworth', 'West Kensington', "Earl's Court", 'Barons Court', 'London', 'Surrey'],
     }
@@ -154,7 +152,7 @@ def footer(depth, mode):
 <div>
 <a class="logo" href="{href('', depth, mode)}" style="align-items:flex-start"><b>We Fitt<span>…</span></b></a>
 <p style="margin-top:14px">{ADDRESS}<br><a href="tel:{TEL}">{PHONE}</a></p>
-<p style="margin-top:10px">Mon–Fri 7am–8pm<br>Sat 8am–6pm · Sun 10am–6pm</p>
+<p style="margin-top:10px">Mon–Fri 8am–6pm<br>Sat &amp; Sun by appointment</p>
 </div>
 <div><h3>The big jobs</h3><ul>
 <li><a href="{href('kitchen-fitting-fulham', depth, mode)}">Kitchen fitting</a></li>
