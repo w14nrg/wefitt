@@ -620,7 +620,7 @@ ABOUT = {
 <h2>Why We Fitt?</h2>
 <p>People walked past the shop and asked if we could fit a door, a tap, a kitchen they'd already bought. The answer was always yes. En-Suites &amp; Bathrooms does full renovations; We Fitt is for everything else, from a single job to a whole kitchen.</p>
 <h2>Nicholas</h2>
-<p>Nicholas has lived in Kensington all his life and has worked in the plumbing and building trade since 1998. He grew up in a building family and was on site as a young boy, learning to plaster. Customers deal with him directly.</p>
+<p>Nicholas was born in Hammersmith, went to school in Fulham and grew up across Hammersmith &amp; Fulham and Kensington &amp; Chelsea, so these are his streets. He has worked in the plumbing and building trade since 1998. He grew up in a building family and was on site as a young boy, learning to plaster. Customers deal with him directly.</p>
 <h2>The team</h2>
 <p>Carpenters, plumbers, electricians, a plasterer, a decorator and a tiler, all on our own team, so one call covers the whole job. Each trade does its own part, and nobody leaves a job half-finished for someone else to sort out.</p>
 <h2>Come and see us</h2>
