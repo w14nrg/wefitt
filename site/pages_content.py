@@ -171,10 +171,16 @@ HOME = {
 </div>
 <p class="reach"><span class="reach-pin" aria-hidden="true"></span><span><strong>Pop into the shop on Munster Road, Fulham</strong> · or we come to you</span></p>
 </div>
+<figure class="hero-photo">
+<img src="{{{{asset:shop-front.jpg}}}}" width="900" height="1848" alt="The We Fitt shop at 287 Munster Road, Fulham, with the We Fit sign, WEFITT.UK in the window and the A-board outside" fetchpriority="high" decoding="async">
+<figcaption>287 Munster Road, Fulham</figcaption>
+</figure>
+</section>
+
+<section class="wrap band house-strip" aria-labelledby="hs-title">
 <div class="hero-house" role="region" aria-label="Pick a room, see what we fit">
-<p class="kicker hh-top">Pick a room. See what we fit.</p>
 <div class="house">{HOUSE_SVG}</div>
-<div class="hh-foot"><span>Tap a room on the house</span><a href="{{{{link:3d-house}}}}">Walk through in 3D →</a></div>
+<div class="hh-foot"><span>Tap a room on the house</span></div>
 <div class="room-card hh-card" aria-live="polite">
 <button class="hh-x" type="button" aria-label="Close">×</button>
 <h3 class="h-m">In the kitchen</h3>
@@ -183,6 +189,12 @@ HOME = {
 <button class="btn btn-go room-go" data-picker="Kitchen fitting">Talk to us about this</button>
 </div>
 <script type="application/json" id="rooms-data">{rooms_json()}</script>
+</div>
+<div class="stack hs-text reveal" style="gap:14px">
+<p class="kicker">Pick a room</p>
+<h2 id="hs-title" class="h-l">See what we fit, room by room</h2>
+<p class="lead">Tap a room on the house to see what we fit in it. Or walk round the whole house in 3D.</p>
+<div class="row"><a class="btn btn-go" href="{{{{link:3d-house}}}}">Walk through in 3D</a></div>
 </div>
 </section>
 
@@ -282,6 +294,7 @@ HOME = {
 <p class="lead">287 Munster Road, Fulham, London SW6 6BW</p>
 <p class="muted">Mon–Fri 7am–8pm · Sat 8am–6pm · Sun 10am–6pm</p>
 <p class="muted">Covering Fulham, Hammersmith, Kensington, Chelsea and the areas around them: Parsons Green, Putney, Wandsworth, West Kensington, Earl's Court and Barons Court.</p>
+<figure class="street-photo"><img src="{{{{asset:shop-street.jpg}}}}" width="900" height="1517" alt="Looking down Munster Road from the We Fitt shop, past the post office towards Twynholm church" loading="lazy" decoding="async"></figure>
 </div>
 {ILLUS['map']()}
 </div>
@@ -601,7 +614,7 @@ ABOUT = {
 <h1 class="h-xl">Same team, same shop</h1>
 <p class="lead">We Fitt is the fitting side of En-Suites &amp; Bathrooms. The shop at 287 Munster Road, the people who answer the phone and the team who turn up are all the same.</p>
 </div>
-{ILLUS['shop']()}
+<figure class="street-photo about-photo"><img src="{{{{asset:shop-street.jpg}}}}" width="900" height="1517" alt="The We Fitt shop on Munster Road, Fulham" loading="lazy" decoding="async"></figure>
 </section>
 <div class="wrap band" style="padding-top:24px">
 <div class="prose" style="max-width:760px">

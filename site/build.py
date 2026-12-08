@@ -193,6 +193,7 @@ def render(page, mode):
             return href(s, depth, mode) + '#' + a
         return href(t, depth, mode)
     body = re.sub(r'\{\{link:([^}]*)\}\}', repl, body)
+    body = re.sub(r'\{\{asset:([^}]*)\}\}', lambda m: '../' * depth + 'assets/' + m.group(1), body)
     body = body.replace('{{PHONE}}', PHONE).replace('{{TEL}}', TEL).replace('{{WA}}', WA)
     canonical = SITE + '/' + (slug + '/' if slug else '')
     robots = '<meta name="robots" content="noindex, nofollow">' if NOINDEX else ''

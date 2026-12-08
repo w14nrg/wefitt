@@ -315,3 +315,14 @@ a{color:var(--copper)}a:hover{color:#E0A56B}
 @keyframes ilfizz{0%{transform:translateY(0);opacity:0}20%{opacity:1}100%{transform:translateY(-26px);opacity:0}}
 @media(prefers-reduced-motion:reduce){.il-fizz{animation:none}}
 @media(max-width:600px){.picker-fab{right:12px;bottom:12px;padding:10px 16px;font-size:14px}body{padding-bottom:64px}}
+
+/* shop photos */
+.hero-photo{margin:0;position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);aspect-ratio:3/4;max-height:640px;background:var(--black-3)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 0;display:block}
+.hero-photo figcaption{position:absolute;left:12px;bottom:12px;background:rgba(20,20,20,.82);color:var(--cream);font-size:14px;font-weight:600;padding:6px 12px;border-radius:999px}
+.house-strip{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,56px);align-items:center}
+.house-strip .hero-house{min-height:420px}
+.street-photo{margin:18px 0 0;border-radius:14px;overflow:hidden;aspect-ratio:4/3}
+.street-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block}
+.about-photo{margin:0;aspect-ratio:4/5}
+@media(max-width:900px){.house-strip{grid-template-columns:1fr}.house-strip .hs-text{order:-1}.hero-photo{aspect-ratio:4/5}}
