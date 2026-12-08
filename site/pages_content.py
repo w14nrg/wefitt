@@ -294,7 +294,6 @@ HOME = {
 <p class="lead">287 Munster Road, Fulham, London SW6 6BW</p>
 <p class="muted">Mon–Fri 7am–8pm · Sat 8am–6pm · Sun 10am–6pm</p>
 <p class="muted">Covering Fulham, Hammersmith, Kensington, Chelsea and the areas around them: Parsons Green, Putney, Wandsworth, West Kensington, Earl's Court and Barons Court.</p>
-<figure class="street-photo"><img src="{{{{asset:shop-street.jpg}}}}" width="900" height="1517" alt="Looking down Munster Road from the We Fitt shop, past the post office towards Twynholm church" loading="lazy" decoding="async"></figure>
 </div>
 {ILLUS['map']()}
 </div>
@@ -614,7 +613,7 @@ ABOUT = {
 <h1 class="h-xl">Same team, same shop</h1>
 <p class="lead">We Fitt is the fitting side of En-Suites &amp; Bathrooms. The shop at 287 Munster Road, the people who answer the phone and the team who turn up are all the same.</p>
 </div>
-<figure class="street-photo about-photo"><img src="{{{{asset:shop-street.jpg}}}}" width="900" height="1517" alt="The We Fitt shop on Munster Road, Fulham" loading="lazy" decoding="async"></figure>
+{ILLUS['shop']()}
 </section>
 <div class="wrap band" style="padding-top:24px">
 <div class="prose" style="max-width:760px">
