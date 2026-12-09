@@ -622,7 +622,7 @@ ABOUT = {
 <h2>Nicholas</h2>
 <p>Nicholas was born in Hammersmith, went to school in Fulham and grew up across Hammersmith &amp; Fulham and Kensington &amp; Chelsea, so these are his streets. He has worked in the plumbing and building trade since 1998. He grew up in a building family and was on site as a young boy, learning to plaster. Customers deal with him directly.</p>
 <h2>The team</h2>
-<p>Carpenters, plumbers, electricians, a plasterer, a decorator and a tiler, all on our own team, so one call covers the whole job. Each trade does its own part, and nobody leaves a job half-finished for someone else to sort out.</p>
+<p>Our own carpentry, plumbing, electrical, plastering, decorating and tiling trades, so one call covers the whole job. Each trade does its own part, and nobody leaves a job half-finished for someone else to sort out.</p>
 <h2>Come and see us</h2>
 <p>The shop is on Munster Road in Fulham. Come in, bring photos or measurements, and talk the job through. <a href="{{{{link:contact}}}}">Opening hours and directions</a>.</p>
 </div>
