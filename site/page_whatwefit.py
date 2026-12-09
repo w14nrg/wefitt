@@ -14,7 +14,7 @@ TRADES = [
      'parts': [('Kitchen fitting', 'kitchen-fitting-fulham'), ('Worktops', 'doors-joinery/worktop-fitting'),
                ('Appliance fitting', 'plumbing-fittings/appliance-fitting'), ('Boiling & sparkling taps', 'plumbing-fittings/boiling-water-taps')]},
     {'id': 'bathrooms', 'name': 'Bathrooms', 'link': 'bathroom-fitting-fulham', 'draw': lambda: ILLUS['bathroom'](),
-     'photo': ('bathroom.jpg', 'A bathroom we fitted on Lillie Road, Fulham', '50% 55%'),
+     'photo': ('bathroom.jpg', 'A bathroom we fitted in Fulham', '50% 55%'),
      'lead': 'Full bathrooms, shower rooms and bath-to-shower swaps, with the plumbing, tiling and electrics done by our own team.',
      'parts': [('Bathroom fitting', 'bathroom-fitting-fulham'), ('Showers', 'plumbing-fittings/shower-fitting'),
                ('Toilets', 'plumbing-fittings/toilet-fitting'), ('Tiling', 'floors-walls-tiling/tiling')]},
@@ -28,7 +28,7 @@ _PHOTOS = {
     'doors-joinery': ('doors.jpg', 'Our team hanging an oak glazed door', '50% 45%'),
     'plumbing-fittings': ('plumbing.jpg', 'Our team fitting a walk-in shower where an old steam cabin used to be', '50% 40%'),
     'electrics': ('electrics.jpg', 'New lighting wired in a renovated room, ready for the fittings', '50% 35%'),
-    'floors-walls-tiling': ('tiling.jpg', 'Marble-effect tiles going down in a shower room on Rosaline Road, Fulham', '50% 55%'),
+    'floors-walls-tiling': ('tiling.jpg', 'Marble-effect tiles going down in a shower room in Fulham', '50% 55%'),
     'loft-windows': ('loft.jpg', 'A roof extension we built, with a roof window fitted', '35% 30%'),
     'outside': ('outside.jpg', 'A decked path and summer house we built', '50% 60%'),
 }
