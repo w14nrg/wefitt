@@ -171,10 +171,16 @@ HOME = {
 </div>
 <p class="reach"><span class="reach-pin" aria-hidden="true"></span><span><strong>Pop into the shop on Munster Road, Fulham</strong> · or we come to you</span></p>
 </div>
+<figure class="hero-photo">
+<img src="{{{{asset:shop-front.jpg}}}}" width="900" height="1848" alt="The We Fitt shop at 287 Munster Road, Fulham, with the We Fit sign, WEFITT.UK in the window and the A-board outside" fetchpriority="high" decoding="async">
+<figcaption>287 Munster Road, Fulham</figcaption>
+</figure>
+</section>
+
+<section class="wrap band house-strip" aria-labelledby="hs-title">
 <div class="hero-house" role="region" aria-label="Pick a room, see what we fit">
-<p class="kicker hh-top">Pick a room. See what we fit.</p>
 <div class="house">{HOUSE_SVG}</div>
-<div class="hh-foot"><span>Tap a room on the house</span><a href="{{{{link:3d-house}}}}">Walk through in 3D →</a></div>
+<div class="hh-foot"><span>Tap a room on the house</span></div>
 <div class="room-card hh-card" aria-live="polite">
 <button class="hh-x" type="button" aria-label="Close">×</button>
 <h3 class="h-m">In the kitchen</h3>
@@ -183,6 +189,12 @@ HOME = {
 <button class="btn btn-go room-go" data-picker="Kitchen fitting">Talk to us about this</button>
 </div>
 <script type="application/json" id="rooms-data">{rooms_json()}</script>
+</div>
+<div class="stack hs-text reveal" style="gap:14px">
+<p class="kicker">Pick a room</p>
+<h2 id="hs-title" class="h-l">See what we fit, room by room</h2>
+<p class="lead">Tap a room on the house to see what we fit in it. Or walk round the whole house in 3D.</p>
+<div class="row"><a class="btn btn-go" href="{{{{link:3d-house}}}}">Walk through in 3D</a></div>
 </div>
 </section>
 
@@ -280,7 +292,7 @@ HOME = {
 <div class="stack reveal">
 <h2 id="visit-title" class="h-l">Pop into the shop</h2>
 <p class="lead">287 Munster Road, Fulham, London SW6 6BW</p>
-<p class="muted">Mon–Fri 7am–8pm · Sat 8am–6pm · Sun 10am–6pm</p>
+<p class="muted">Mon–Fri 8am–6pm · Sat &amp; Sun by appointment</p>
 <p class="muted">Covering Fulham, Hammersmith, Kensington, Chelsea and the areas around them: Parsons Green, Putney, Wandsworth, West Kensington, Earl's Court and Barons Court.</p>
 </div>
 {ILLUS['map']()}
@@ -608,7 +620,7 @@ ABOUT = {
 <h2>Why We Fitt?</h2>
 <p>People walked past the shop and asked if we could fit a door, a tap, a kitchen they'd already bought. The answer was always yes. En-Suites &amp; Bathrooms does full renovations; We Fitt is for everything else, from a single job to a whole kitchen.</p>
 <h2>Nicholas</h2>
-<p>Nicholas has lived in Kensington all his life and has worked in the plumbing and building trade since 1998. He grew up in a building family and was on site as a young boy, learning to plaster. Customers deal with him directly.</p>
+<p>Nicholas was born in Hammersmith, went to school in Fulham and grew up across Hammersmith &amp; Fulham and Kensington &amp; Chelsea, so these are his streets. He has worked in the plumbing and building trade since 1998. He grew up in a building family and was on site as a young boy, learning to plaster. Customers deal with him directly.</p>
 <h2>The team</h2>
 <p>Carpenters, plumbers, electricians, a plasterer, a decorator and a tiler, all on our own team, so one call covers the whole job. Each trade does its own part, and nobody leaves a job half-finished for someone else to sort out.</p>
 <h2>Come and see us</h2>
@@ -636,9 +648,9 @@ CONTACT = {
 <div class="side-box">
 <h2 class="h-m" style="margin-bottom:12px">Opening hours</h2>
 <table style="width:100%;border-collapse:collapse;font-size:16px">
-<tr><td style="padding:8px 0;border-bottom:1px solid var(--black-3)">Monday – Friday</td><td style="text-align:right;border-bottom:1px solid var(--black-3)">7am – 8pm</td></tr>
-<tr><td style="padding:8px 0;border-bottom:1px solid var(--black-3)">Saturday</td><td style="text-align:right;border-bottom:1px solid var(--black-3)">8am – 6pm</td></tr>
-<tr><td style="padding:8px 0">Sunday</td><td style="text-align:right">10am – 6pm</td></tr>
+<tr><td style="padding:8px 0;border-bottom:1px solid var(--black-3)">Monday – Friday</td><td style="text-align:right;border-bottom:1px solid var(--black-3)">8am – 6pm</td></tr>
+<tr><td style="padding:8px 0;border-bottom:1px solid var(--black-3)">Saturday</td><td style="text-align:right;border-bottom:1px solid var(--black-3)">By appointment</td></tr>
+<tr><td style="padding:8px 0">Sunday</td><td style="text-align:right">By appointment</td></tr>
 </table>
 <p class="open-badge" style="margin-top:14px"><i aria-hidden="true"></i><span>Shop hours</span></p>
 </div>
