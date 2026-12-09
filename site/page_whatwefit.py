@@ -26,7 +26,6 @@ TRADES = [
 ]
 _PHOTOS = {
     'doors-joinery': ('doors.jpg', 'Our team hanging an oak glazed door', '50% 45%'),
-    'plumbing-fittings': ('plumbing.jpg', 'An under-sink water heater we installed', '50% 50%'),
     'electrics': ('electrics.jpg', 'New lighting wired in a renovated room, ready for the fittings', '50% 35%'),
     'floors-walls-tiling': ('tiling.jpg', 'Marble-effect tiles going down in a shower room on Rosaline Road, Fulham', '50% 55%'),
     'loft-windows': ('loft.jpg', 'A roof extension we built, with a roof window fitted', '35% 30%'),
