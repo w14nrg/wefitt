@@ -13,7 +13,7 @@ if (menuBtn && nav) {
 }
 
 /* open now badge — shop hours, London time */
-const hours = {1:[7,20],2:[7,20],3:[7,20],4:[7,20],5:[7,20],6:[8,18],0:[10,18]};
+const hours = {1:[8,18],2:[8,18],3:[8,18],4:[8,18],5:[8,18],6:null,0:null};
 function londonNow(){
   const parts = new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
   const get = t => parts.find(p => p.type === t)?.value;
@@ -22,11 +22,15 @@ function londonNow(){
 }
 function fmt(h){ return h === 12 ? '12pm' : h > 12 ? (h-12)+'pm' : h+'am'; }
 function updateBadge(){
-  const n = londonNow(); const [o,c] = hours[n.d]; const now = n.h + n.m/60;
+  const n = londonNow(); const now = n.h + n.m/60;
   let text, open = false;
-  if (now >= o && now < c) { open = true; text = 'Open now · until ' + fmt(c); }
-  else if (now < o) { text = 'Closed · opens ' + fmt(o); }
-  else { const t = hours[(n.d+1)%7]; text = 'Closed · opens ' + fmt(t[0]) + ' tomorrow'; }
+  const nextOpen = () => { for (let i = 1; i <= 7; i++) { const d = (n.d + i) % 7; if (hours[d]) return [d, hours[d][0], i]; } };
+  if (!hours[n.d] || now >= hours[n.d][1]) {
+    const [d, h, i] = nextOpen();
+    text = (!hours[n.d] ? 'By appointment today' : 'Closed') + ' · opens ' + fmt(h) + ' ' + (i === 1 ? 'tomorrow' : ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][d]);
+  }
+  else if (now >= hours[n.d][0]) { open = true; text = 'Open now · until ' + fmt(hours[n.d][1]); }
+  else { text = 'Closed · opens ' + fmt(hours[n.d][0]); }
   document.querySelectorAll('.open-badge').forEach(b => {
     b.classList.toggle('is-open', open);
     const s = b.querySelector('span'); if (s) s.textContent = text;
