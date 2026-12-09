@@ -43,24 +43,32 @@ document.documentElement.classList.add('js');
 const AUTO = [
   ['main h1, main .kicker, main .lead, main .crumbs, main .row', 'up'],
   ['.prose > h2, .prose > h3, .prose > p, .prose > ul, .prose > ol, .prose > .check, .prose > .faq', 'up'],
-  ['.facts > div, .grid > *, .steps > div, .ticks p, .faq details, .side-box, .room-card li', 'pop'],
-  ['.house, .mini-store, .builder, .renov, .card, .cat, .garden, .ph, .contact-band h2', 'up'],
+  ['main .cat, main .card, .facts > div, .grid > *, .steps > div, .ticks p, .faq details, .side-box, .room-card li', 'pop'],
+  ['.house, .mini-store, .builder, .renov, .card, .garden, .ph, .contact-band h2, main h2, main .h-l, .hs-text, .reach', 'up'],
+  ['.illus, .hero-house, .shop-map, .nc-draw, .hero-photo', 'draw'],
 ];
 AUTO.forEach(([sel, kind]) => document.querySelectorAll(sel).forEach(el => {
   if (el.closest('.site-head, .picker') || el.classList.contains('reveal')) return;
   el.classList.add('reveal', 'rv-' + kind);
 }));
+// cards and side-by-side blocks come in from alternating sides
+document.querySelectorAll('main .new-card').forEach(el => {
+  if (el.closest('.site-head, .picker, .hero-house')) return;
+  const sibs = [...el.parentElement.children];
+  el.classList.add('reveal'); el.classList.remove('rv-up', 'rv-pop');
+  el.classList.add(sibs.indexOf(el) % 2 ? 'rv-right' : 'rv-left');
+});
 // ripple: siblings that animate together get a short stagger
 document.querySelectorAll('.reveal').forEach(el => {
   const sibs = [...el.parentElement.children].filter(c => c.classList.contains('reveal'));
   const i = sibs.indexOf(el);
-  if (sibs.length > 1) el.style.transitionDelay = Math.min(i, 6) * 70 + 'ms';
+  if (sibs.length > 1) el.style.transitionDelay = Math.min(i, 6) * 130 + 'ms';
 });
 const revealEls = document.querySelectorAll('.reveal');
 if (!reduce && 'IntersectionObserver' in window) {
   const io = new IntersectionObserver(es => es.forEach(e => {
     if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-  }), {rootMargin: '0px 0px -6% 0px', threshold: 0.08});
+  }), {rootMargin: '0px 0px -12% 0px', threshold: 0.12});
   revealEls.forEach(el => io.observe(el));
 } else { revealEls.forEach(el => el.classList.add('in')); }
 

@@ -202,8 +202,11 @@ a{color:var(--copper)}a:hover{color:#E0A56B}
 .legal{border-top:1px solid var(--black-3);margin-top:36px;padding-top:20px}
 
 /* reveal — only hidden once JS is running, so content is never lost */
-.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
-.js .reveal.rv-pop{transform:translateY(22px) scale(.96)}
+.js .reveal{opacity:0;transform:translateY(64px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.js .reveal.rv-pop{transform:translateY(48px) scale(.9)}
+.js .reveal.rv-left{transform:translateX(-80px)}
+.js .reveal.rv-right{transform:translateX(80px)}
+.js .reveal.rv-draw{transform:translateY(40px) scale(.88)}
 .js .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -327,3 +330,4 @@ a{color:var(--copper)}a:hover{color:#E0A56B}
 .about-photo{margin:0;aspect-ratio:4/5}
 @media(max-width:900px){.house-strip{grid-template-columns:1fr}.house-strip .hs-text{order:-1}.hero-photo{width:100%}.hero-photo img{width:100%;height:auto}}
 @media(max-width:900px){.hero:has(.hero-photo){row-gap:20px}.hero:has(.hero-photo)>.stack{display:contents}.hero:has(.hero-photo) .tag{order:1}.hero:has(.hero-photo) .big{order:2}.hero-photo{order:3}.hero:has(.hero-photo) .lead,.hero:has(.hero-photo) .row,.hero:has(.hero-photo) .reach{order:4}}
+main{overflow-x:clip}
