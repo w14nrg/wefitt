@@ -29,6 +29,7 @@ _PHOTOS = {
     'plumbing-fittings': ('plumbing.jpg', 'Our team fitting a heated towel rail', '45% 45%'),
     'electrics': ('electrics.jpg', 'A new consumer unit fitted by our electrician', '50% 50%'),
     'floors-walls-tiling': ('tiling.jpg', 'Marble-effect tiling in a shower room we fitted on Rosaline Road, Fulham', '50% 60%'),
+    'loft-windows': ('loft.jpg', 'A roof extension we built, with a roof window fitted', '35% 30%'),
     'outside': ('outside.jpg', 'A decked path and summer house we built', '50% 60%'),
 }
 _LEADS = {
