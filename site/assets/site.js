@@ -43,24 +43,32 @@ document.documentElement.classList.add('js');
 const AUTO = [
   ['main h1, main .kicker, main .lead, main .crumbs, main .row', 'up'],
   ['.prose > h2, .prose > h3, .prose > p, .prose > ul, .prose > ol, .prose > .check, .prose > .faq', 'up'],
-  ['.facts > div, .grid > *, .steps > div, .ticks p, .faq details, .side-box, .room-card li', 'pop'],
-  ['.house, .mini-store, .builder, .renov, .card, .cat, .garden, .ph, .contact-band h2', 'up'],
+  ['main .cat, main .card, .facts > div, .grid > *, .steps > div, .ticks p, .faq details, .side-box, .room-card li', 'pop'],
+  ['.house, .mini-store, .builder, .renov, .card, .garden, .ph, .contact-band h2, main h2, main .h-l, .hs-text, .reach', 'up'],
+  ['.illus, .hero-house, .shop-map, .nc-draw, .hero-photo, .ws', 'draw'],
 ];
 AUTO.forEach(([sel, kind]) => document.querySelectorAll(sel).forEach(el => {
-  if (el.closest('.site-head, .picker') || el.classList.contains('reveal')) return;
+  if (el.closest('.site-head, .picker, .ws') || el.classList.contains('reveal')) return;
   el.classList.add('reveal', 'rv-' + kind);
 }));
+// cards and side-by-side blocks come in from alternating sides
+document.querySelectorAll('main .new-card').forEach(el => {
+  if (el.closest('.site-head, .picker, .hero-house')) return;
+  const sibs = [...el.parentElement.children];
+  el.classList.add('reveal'); el.classList.remove('rv-up', 'rv-pop');
+  el.classList.add(sibs.indexOf(el) % 2 ? 'rv-right' : 'rv-left');
+});
 // ripple: siblings that animate together get a short stagger
 document.querySelectorAll('.reveal').forEach(el => {
   const sibs = [...el.parentElement.children].filter(c => c.classList.contains('reveal'));
   const i = sibs.indexOf(el);
-  if (sibs.length > 1) el.style.transitionDelay = Math.min(i, 6) * 70 + 'ms';
+  if (sibs.length > 1) el.style.transitionDelay = Math.min(i, 6) * 130 + 'ms';
 });
 const revealEls = document.querySelectorAll('.reveal');
 if (!reduce && 'IntersectionObserver' in window) {
   const io = new IntersectionObserver(es => es.forEach(e => {
     if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-  }), {rootMargin: '0px 0px -6% 0px', threshold: 0.08});
+  }), {rootMargin: '0px 0px -12% 0px', threshold: 0.12});
   revealEls.forEach(el => io.observe(el));
 } else { revealEls.forEach(el => el.classList.add('in')); }
 
@@ -195,3 +203,37 @@ document.querySelectorAll('[data-store]').forEach(builder => {
 
 document.querySelectorAll('.year').forEach(y => y.textContent = new Date().getFullYear());
 }
+
+/* drawing-to-photo sliders: start on the drawing, drag to reveal the real job */
+document.querySelectorAll('[data-ws]').forEach(ws => {
+  const handle = ws.querySelector('.ws-handle');
+  let drag = false, startX = 0, startY = 0, decided = false;
+  const set = p => {
+    p = Math.max(0, Math.min(100, p));
+    ws.style.setProperty('--p', p + '%');
+    ws.classList.toggle('at-start', p < 3);
+    ws.classList.toggle('revealed', p > 60);
+    if (p > 2) ws.classList.add('moved');
+    handle.setAttribute('aria-valuenow', Math.round(p));
+  };
+  const toP = x => { const r = ws.getBoundingClientRect(); return (x - r.left) / r.width * 100; };
+  ws.classList.add('at-start');
+  ws.addEventListener('pointerdown', e => { drag = true; decided = e.pointerType !== 'touch'; startX = e.clientX; startY = e.clientY; if (decided) { ws.setPointerCapture(e.pointerId); set(toP(e.clientX)); } });
+  ws.addEventListener('pointermove', e => {
+    if (!drag) return;
+    if (!decided) {
+      const dx = Math.abs(e.clientX - startX), dy = Math.abs(e.clientY - startY);
+      if (dx < 6 && dy < 6) return;
+      if (dy > dx) { drag = false; return; }
+      decided = true; ws.setPointerCapture(e.pointerId);
+    }
+    set(toP(e.clientX));
+  });
+  const end = () => { drag = false; };
+  ws.addEventListener('pointerup', end); ws.addEventListener('pointercancel', end);
+  handle.addEventListener('keydown', e => {
+    const cur = parseFloat(ws.style.getPropertyValue('--p')) || 0;
+    if (e.key === 'ArrowRight') { set(cur + 10); e.preventDefault(); }
+    if (e.key === 'ArrowLeft') { set(cur - 10); e.preventDefault(); }
+  });
+});

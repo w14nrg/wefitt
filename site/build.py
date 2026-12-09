@@ -8,7 +8,8 @@ Run:  python3 build.py
 import json, os, re, shutil
 from pages_content import PAGES, CATEGORIES, ITEMS, ROOMS
 from pages_items import ITEM_PAGES
-PAGES = PAGES + ITEM_PAGES
+from page_whatwefit import WHATWEFIT
+PAGES = PAGES + [WHATWEFIT] + ITEM_PAGES
 
 SITE = 'https://www.wefitt.uk'
 PHONE = '020 7386 0000'
@@ -36,7 +37,7 @@ NAV = [
     ('Bathrooms', 'bathroom-fitting-fulham'),
     ('En-suites', 'en-suite-fitting-fulham'),
     ('EV chargers', 'electrics/ev-chargers'),
-    ('What we fit', '#building'),
+    ('What we fit', 'what-we-fit'),
     ('About', 'about'),
     ('Visit us', 'contact'),
 ]
