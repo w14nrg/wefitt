@@ -326,3 +326,4 @@ a{color:var(--copper)}a:hover{color:#E0A56B}
 .street-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block}
 .about-photo{margin:0;aspect-ratio:4/5}
 @media(max-width:900px){.house-strip{grid-template-columns:1fr}.house-strip .hs-text{order:-1}.hero-photo{width:100%}.hero-photo img{width:100%;height:auto}}
+@media(max-width:900px){.hero:has(.hero-photo){row-gap:20px}.hero:has(.hero-photo)>.stack{display:contents}.hero:has(.hero-photo) .tag{order:1}.hero:has(.hero-photo) .big{order:2}.hero-photo{order:3}.hero:has(.hero-photo) .lead,.hero:has(.hero-photo) .row,.hero:has(.hero-photo) .reach{order:4}}
