@@ -214,6 +214,11 @@ def render(page, mode):
 <meta property="og:url" content="{canonical}">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#141414">
+<link rel="icon" href="{'../'*depth}favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="{asset('icons/icon-32.png', depth)}">
+<link rel="icon" type="image/png" sizes="192x192" href="{asset('icons/icon-192.png', depth)}">
+<link rel="apple-touch-icon" href="{asset('icons/apple-touch-icon.png', depth)}">
+<link rel="manifest" href="{asset('icons/site.webmanifest', depth)}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -261,6 +266,9 @@ def render_3d(mode):
 <meta name="description" content="Walk round a house in 3D and tap anything – kitchens, bathrooms, stairs, doors, floors, gardens – to see what we fit across Fulham, Hammersmith, Kensington and Chelsea.">
 <link rel="canonical" href="{SITE}/3d-house/">
 {robots}
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/icon-32.png">
+<link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -359,6 +367,7 @@ def build(mode):
     os.makedirs(os.path.join(out, '3d-house'), exist_ok=True)
     with open(os.path.join(out, '3d-house', 'index.html'), 'w') as f:
         f.write(render_3d(mode))
+    shutil.copy(os.path.join(HERE, 'favicon.ico'), os.path.join(out, 'favicon.ico'))
     if mode == 'dist':
         with open(os.path.join(out, 'googleb347dcd6249648e2.html'), 'w') as f:
             f.write('google-site-verification: googleb347dcd6249648e2.html')
