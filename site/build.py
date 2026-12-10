@@ -17,7 +17,7 @@ TEL = '+442073860000'
 WA = 'https://wa.me/442073860000'
 ADDRESS = '287 Munster Road, Fulham, London SW6 6BW'
 # Keep the draft out of Google until launch day. Set to False to go live.
-NOINDEX = True
+NOINDEX = False
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)

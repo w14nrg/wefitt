@@ -366,7 +366,7 @@ KITCHEN = {
 <p>A straightforward fit into the same layout usually takes about one to two weeks. Moving the sink, adding circuits, levelling floors or waiting for stone worktops all add time. We give you a clear timeline after the survey.</p>
 
 <h2>Electrics and gas in a kitchen</h2>
-<p>New circuits for ovens, hobs and appliances are notifiable electrical work under Part P of the Building Regulations in England, and are tested and certified once they're in. Gas hobs and cookers must be connected by a Gas Safe registered engineer.</p>
+<p>Ovens, hobs and big appliances may need their own new circuits, and everything is tested once it's in. Gas hobs and cookers must be connected by a Gas Safe registered engineer.</p>
 
 <h2>Questions people ask</h2>
 {_faqs(KITCHEN_FAQ)}
@@ -440,7 +440,7 @@ BATHROOM = {
 </div>
 
 <h2>Electrics in a bathroom</h2>
-<p>Bathrooms are a special location in the wiring regulations. Electrical work in the zones around a bath or shower is notifiable under Part P in England, and must be tested and certified. That covers lights, extractor fans, electric towel rails and shaver points.</p>
+<p>Bathrooms are a special location in the wiring regulations. Electrical work in the zones around a bath or shower needs suitably rated fittings and careful wiring. That covers lights, extractor fans, electric towel rails and shaver points.</p>
 
 <h2>How long does it take?</h2>
 <p>A straightforward bathroom refit usually takes around one to two weeks, depending on tiling and how much needs moving. A bath-to-shower swap in the same footprint can be quicker. You get a clear timeline after the survey.</p>
@@ -510,7 +510,7 @@ ENSUITE = {
 </ol>
 
 <h2>Rules that apply</h2>
-<p>An en-suite inside a house doesn't normally need planning permission. The new drainage, ventilation and electrics do come under the Building Regulations, so the work has to be signed off. Electrical work in a room with a shower is notifiable under Part P. We tell you exactly what applies to your job.</p>
+<p>An en-suite inside a house doesn't normally need planning permission. The new drainage, ventilation and electrics do come under the Building Regulations, so the work has to be signed off. We tell you exactly what applies to your job.</p>
 
 <h2>Questions people ask</h2>
 {_faqs(ENS_FAQ)}
