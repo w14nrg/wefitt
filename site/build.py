@@ -9,7 +9,8 @@ import json, os, re, shutil
 from pages_content import PAGES, CATEGORIES, ITEMS, ROOMS
 from pages_items import ITEM_PAGES
 from page_whatwefit import WHATWEFIT
-PAGES = PAGES + [WHATWEFIT] + ITEM_PAGES
+from page_areas import AREA_PAGES, AREA_NAMES
+PAGES = PAGES + [WHATWEFIT] + ITEM_PAGES + AREA_PAGES
 
 SITE = 'https://www.wefitt.uk'
 PHONE = '020 7386 0000'
@@ -80,7 +81,7 @@ def schema(page):
         'openingHoursSpecification': [
             {'@type': 'OpeningHoursSpecification', 'dayOfWeek': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], 'opens': '08:00', 'closes': '18:00'},
         ],
-        'areaServed': ['Fulham', 'Hammersmith', 'Kensington', 'Chelsea', 'Parsons Green', 'Putney', 'Wandsworth', 'West Kensington', "Earl's Court", 'Barons Court', 'London', 'Surrey'],
+        'areaServed': ['Fulham'] + [n.replace('’', "'") for n in AREA_NAMES] + ['London', 'Surrey'],
     }
     out = [base]
     if page.get('faqs'):
@@ -166,6 +167,7 @@ def footer(depth, mode):
 <div><h3>We Fitt</h3><ul>
 <li><a href="{href('about', depth, mode)}">About us</a></li>
 <li><a href="{href('contact', depth, mode)}">Visit the shop</a></li>
+<li><a href="{href('areas', depth, mode)}">Areas we cover</a></li>
 <li><a href="{href('privacy', depth, mode)}">Privacy</a></li>
 </ul></div>
 </div>

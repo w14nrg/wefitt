@@ -360,3 +360,17 @@ main{overflow-x:clip}
 .ws-cap{position:absolute;left:12px;bottom:12px;right:12px;width:fit-content;background:rgba(20,20,20,.82);color:var(--cream);font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;opacity:0;transition:opacity .3s;pointer-events:none}
 .ws.revealed .ws-cap{opacity:1}
 .js .ws-handle:focus-visible{outline:3px solid var(--cream);outline-offset:2px}
+
+/* area pages */
+.area-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(24px,4vw,56px);align-items:start}
+.area-pop{background:var(--black-2,#1e1c1a);border:1px solid var(--black-3);border-radius:var(--r);padding:24px}
+.cat-chips{display:flex;flex-direction:column;gap:10px}
+.cat-chip{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border-radius:12px;border:1px solid var(--black-3);color:var(--cream);text-decoration:none;font-weight:700}
+.cat-chip::after{content:"→";color:var(--copper)}
+.cat-chip:hover{border-color:var(--copper)}
+.area-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin-top:12px}
+.area-card{display:flex;flex-direction:column;gap:4px;padding:18px;border-radius:14px;border:1px solid var(--black-3);color:var(--cream);text-decoration:none}
+.area-card b{font-size:19px}.area-card span{color:var(--muted,#B7AFA4);font-size:14px}
+.area-card:hover{border-color:var(--copper)}
+@media(max-width:900px){.area-grid{grid-template-columns:1fr}}
+.area-grid .ticks{grid-template-columns:1fr}
