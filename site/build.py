@@ -358,6 +358,8 @@ def build(mode):
     with open(os.path.join(out, '3d-house', 'index.html'), 'w') as f:
         f.write(render_3d(mode))
     if mode == 'dist':
+        with open(os.path.join(out, 'googleb347dcd6249648e2.html'), 'w') as f:
+            f.write('google-site-verification: googleb347dcd6249648e2.html')
         with open(os.path.join(out, 'robots.txt'), 'w') as f:
             f.write('User-agent: *\n' + ('Disallow: /\n' if NOINDEX else 'Allow: /\n') + f'Sitemap: {SITE}/sitemap.xml\n')
         urls = ''.join(f'<url><loc>{SITE}/{p["slug"] + "/" if p["slug"] else ""}</loc></url>' for p in PAGES if p['slug'] != '404') + f'<url><loc>{SITE}/3d-house/</loc></url>'
